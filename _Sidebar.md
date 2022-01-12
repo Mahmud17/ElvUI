@@ -11,7 +11,7 @@
 
 ## Other Guides
 
-* [PH]()
+* [Filters](https://github.com/tukui-org/ElvUI/wiki/filters)
 * [PH]()
 * [PH]()
 * [PH]()
