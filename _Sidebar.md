@@ -8,6 +8,7 @@
 * [Errors](https://github.com/tukui-org/ElvUI/wiki/errors)
 * [Backups](https://www.wowhead.com/backing-up-important-wow-data)
 * [Wowhead](https://www.wowhead.com/guides/elvui-addon-setup-customization)
+* [Profile Export](https://github.com/tukui-org/ElvUI/wiki/export)
 
 ## Feature Guides
 
