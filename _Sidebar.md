@@ -13,8 +13,7 @@
 
 * [Filters](https://github.com/tukui-org/ElvUI/wiki/filters)
 * [Custom Texts](https://github.com/tukui-org/ElvUI/wiki/custom-texts)
-* [PH]()
-* [PH]()
+* [Custom Media](https://github.com/tukui-org/ElvUI/wiki/custom-media)
 
 ## FAQs
 
