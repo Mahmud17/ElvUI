@@ -5,7 +5,7 @@
 ## General Guides
 
 * [Install](https://github.com/tukui-org/ElvUI/wiki/install)
-* [PH]()
+* [Errors](https://github.com/tukui-org/ElvUI/wiki/errors)
 * [PH]()
 * [PH]()
 
