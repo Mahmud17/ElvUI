@@ -23,5 +23,5 @@
 
 ## Links
 
-* [PH]()
-* [PH]()
+* [Discord](https://discord.gg/xFWcfgE)
+* [Website](https://www.tukui.org/welcome.php)
