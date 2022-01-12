@@ -1,4 +1,4 @@
-The following example is a framework of how to create some options that can be handled in the ElvUI OptionsUI.  
+## ElvUI Plugin Installer Framework
 
 ## Download
 
