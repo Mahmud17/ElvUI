@@ -1,20 +1,20 @@
-## KNOWN ELVUI ISSUES & TODO LIST
+## Known issues and ToDo list
 • None  
 
 
-## BLIZZARD ISSUES (WE CANT FIX THOSE)
+## Blizzard issues
 • Heal Prediction API only works on direct heals, which means HoTs are broken  
 • See https://github.com/Stanzilla/WoWUIBugs/issues/163  
 
 
-## GENERAL QUESTIONS
+## General Questions
 
 **Can I use my ElvUI profile for all WoW versions ?**  
 Yes. Just use the export & import functions in the Profiles section.  
 Note: Don't forget to export the private tab under "Choose What To Export" aswell.  
 
 
-## CHAT QUESTIONS
+## Chat questions
 
 **How can I add more chat tabs ?**  
 Rightclick your "General" chat tab -> Create New Window -> Name -> Accept  
@@ -30,7 +30,7 @@ Skip to the end and click "Finished"
 Chat Addon conflicts: Prat, Leatrix Combat Log Hide, Chatter, Glass  
 
 
-## TBC QUESTIONS
+## TBC specific Questions
 
 **How can I see the happiness of my pet on my hunter?**  
 Use either [happiness:full] or [happiness:icon] or [happiness:discord] as a custom tag  
@@ -44,7 +44,7 @@ You can do the same for enemy NPC nameplates: NamePlates •  Enemy NPC •  Hea
 No, we suggest to use a simple progress bar WeakAura or a lightweight AddOn for this feature.  
 
 
-## UNITFRAME QUESTIONS
+## UnitFrame Questions
 
 **What are those little squares on my UnitFrames?**  
 BuffIndicators for your class buffs, hots and shields. You can edit them here:  
@@ -64,7 +64,7 @@ How to set up Filters (Guide): https://www.tukui.org/forum/viewtopic.php?f=5&t=2
 Enable UnitFrames • Individual Units • Player • Power • Energy/Mana Regen Tick  
 
 
-## NAMEPLATE QUESTIONS
+## NamePlate Questions
 
 **How can I increase my nameplate distance in TBC?**  
 NamePlates -> General -> Load Distance (41 yards is max for TBC)  
