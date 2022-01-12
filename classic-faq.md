@@ -68,8 +68,8 @@ Filters • "Select Filter" • BuffIndicator • "Select Spell" • Spell Name 
 UnitFrames -> Unit -> Buffs/Debuffs -> Filters -> Min/Maximum Duration -> Set both to 0  
 UnitFrames -> Unit -> Buffs/Debuffs -> Filter Priority  
 If you want to see all Buffs/Debuffs use the following Filter Priority  
-1) Blacklist 2) Personal 3) NonPersonal  
-How to set up Filters (Guide): https://www.tukui.org/forum/viewtopic.php?f=5&t=2  
+1: Blacklist 2: Personal 3: NonPersonal  
+How to set up Filters (Guide): https://github.com/tukui-org/ElvUI/wiki/filters 
 
 **How can I display energy ticks and mp5 ticks?**  
 Enable UnitFrames • Individual Units • Player • Power • Energy/Mana Regen Tick  
