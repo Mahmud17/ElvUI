@@ -18,8 +18,8 @@
 
 ## FAQs
 
-* [PH]()
-* [PH]()
+* [Classic FAQ](https://github.com/tukui-org/ElvUI/wiki/install/classic-faq)
+* [TBC FAQ](https://github.com/tukui-org/ElvUI/wiki/install/tbc-faq)
 
 ## Links
 
