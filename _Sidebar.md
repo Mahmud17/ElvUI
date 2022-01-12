@@ -9,7 +9,7 @@
 * [Backups](https://www.wowhead.com/backing-up-important-wow-data)
 * [Wowhead](https://www.wowhead.com/guides/elvui-addon-setup-customization)
 
-## Other Guides
+## Feature Guides
 
 * [Filters](https://github.com/tukui-org/ElvUI/wiki/filters)
 * [PH]()
