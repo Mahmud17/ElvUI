@@ -2,8 +2,11 @@ Tukui is a community revolving around sharing, coding and gaming. A valuable res
 
 Tukui is a mature community of players dedicated to create an awesome gaming experience for World of Warcraft. The community was created in 2008. Since then, the staff of Tukui have been working hard to provide various addons and interfaces for World of Warcraft including the very popular user interfaces Tukui and ElvUI.
 
-Downloads:  
+**Downloads:**  
+
 [ElvUI for Retail](https://www.tukui.org/download.php?ui=elvui)  
 [ElvUI for TBC](https://www.tukui.org/classic-tbc-addons.php?id=2)  
 [ElvUI for Classic](https://www.tukui.org/classic-addons.php?id=2)  
-*Note: We only support official Blizzard servers. No private servers.
+[ElvUI for PTR](https://github.com/tukui-org/ElvUI/archive/refs/heads/ptr.zip)  
+
+*Note: We only support official Blizzard servers. No private servers.  
