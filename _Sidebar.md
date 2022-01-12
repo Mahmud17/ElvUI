@@ -23,6 +23,7 @@
 
 ## Links
 
+* [Donate](https://tukui.org/support.php)
 * [Discord](https://discord.gg/xFWcfgE)
 * [Website](https://www.tukui.org/welcome.php)
 * [Changelogs](https://github.com/tukui-org/ElvUI/wiki/changelogs)
