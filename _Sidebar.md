@@ -4,17 +4,21 @@
 
 ## General Guides
 
-* [Install](https://github.com/tukui-org/ElvUI/wiki/install)
-* [Errors](https://github.com/tukui-org/ElvUI/wiki/errors)
 * [Backups](https://www.wowhead.com/backing-up-important-wow-data)
+* [Errors](https://github.com/tukui-org/ElvUI/wiki/errors)
+* [Install](https://github.com/tukui-org/ElvUI/wiki/install)
 * [Wowhead](https://www.wowhead.com/guides/elvui-addon-setup-customization)
-* [Profile Export](https://github.com/tukui-org/ElvUI/wiki/export)
 
 ## Feature Guides
 
 * [Filters](https://github.com/tukui-org/ElvUI/wiki/filters)
-* [Custom Texts](https://github.com/tukui-org/ElvUI/wiki/custom-texts)
 * [Custom Media](https://github.com/tukui-org/ElvUI/wiki/custom-media)
+* [Custom Texts](https://github.com/tukui-org/ElvUI/wiki/custom-texts)
+* [Profile Export](https://github.com/tukui-org/ElvUI/wiki/export)
+
+## Coding Guides
+
+* [Plugin Template](https://github.com/tukui-org/ElvUI/wiki/plugin-template)
 
 ## FAQs
 
@@ -23,7 +27,7 @@
 
 ## Links
 
-* [Donate](https://tukui.org/support.php)
-* [Discord](https://discord.gg/xFWcfgE)
-* [Website](https://www.tukui.org/welcome.php)
 * [Changelogs](https://github.com/tukui-org/ElvUI/wiki/changelogs)
+* [Discord](https://discord.gg/xFWcfgE)
+* [Donate](https://tukui.org/support.php)
+* [Website](https://www.tukui.org/welcome.php)
