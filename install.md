@@ -1,3 +1,14 @@
+## Short version
+
+**1)** Delete the old folders first. Never override.  
+**2)** Download the AddOn.  
+**3)** Right-click and extract it.  
+**4)** Then move the folder(s) to:  
+• Retail: `World of Warcraft / _retail_ / Interface / AddOns`  
+• Classic: `World of Warcraft / _classic_era_ / Interface / AddOns`  
+• TBC: `World of Warcraft / _classic_ / Interface / AddOns`  
+• PTR: `World of Warcraft / _ptr_ / Interface / AddOns` 
+
 ## Full version
 
 **Step 1)** Delete your old AddOn files (this will NOT touch your settings, because they are stored in the WTF folder)  
@@ -18,13 +29,3 @@ Open your **Battle.net app** and select World of Warcraft - then click on the "*
 Click on "**Show in Explorer**". This will highlight the correct folder for your WoW version ( **_retail_** or **_classic_** ) as you can see here:  
 
 ![Image 2](https://i.imgur.com/Akc3ZH3.png "Image 2")
-
-## Short version
-
-**1)** Download the AddOn.  
-**2)** Right-click and extract it.  
-**3)** Then move the folder(s) to:  
-• Retail: `World of Warcraft / _retail_ / Interface / AddOns`  
-• Classic: `World of Warcraft / _classic_era_ / Interface / AddOns`  
-• TBC: `World of Warcraft / _classic_ / Interface / AddOns`  
-• PTR: `World of Warcraft / _ptr_ / Interface / AddOns`  
