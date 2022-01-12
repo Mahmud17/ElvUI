@@ -12,7 +12,7 @@
 ## Feature Guides
 
 * [Filters](https://github.com/tukui-org/ElvUI/wiki/filters)
-* [PH]()
+* [Custom Texts](https://github.com/tukui-org/ElvUI/wiki/custom-texts)
 * [PH]()
 * [PH]()
 
