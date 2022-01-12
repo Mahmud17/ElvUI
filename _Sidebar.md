@@ -19,6 +19,7 @@
 ## Coding Guides
 
 * [Plugin Template](https://github.com/tukui-org/ElvUI/wiki/plugin-template)
+* [Symlink Tutorial](https://github.com/tukui-org/ElvUI/wiki/symlink-tutorial)
 
 ## FAQs
 
