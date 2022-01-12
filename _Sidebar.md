@@ -6,7 +6,7 @@
 
 * [Install](https://github.com/tukui-org/ElvUI/wiki/install)
 * [Errors](https://github.com/tukui-org/ElvUI/wiki/errors)
-* [PH]()
+* [Wowhead](https://www.wowhead.com/guides/elvui-addon-setup-customization)
 * [PH]()
 
 ## Other Guides
