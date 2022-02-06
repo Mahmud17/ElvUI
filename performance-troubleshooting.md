@@ -8,7 +8,7 @@
 * (2) Temporary disable other AddOns and reload the UI using the following chat command `/edebug on`  
 * (3) Confirm the "You are using CPU Profiling" Pop-Up window by clicking on **Continue**  
 
-## Which modules are "Official ElvUI"
+## Official ElvUI modules
 
 * ElvUI is only **ElvUI** and **ElvUI OptionsUI** if you look in your AddOn list ingame  
 * Everything else starting with **ElvUI** in the name is 3rd party and not related to us
