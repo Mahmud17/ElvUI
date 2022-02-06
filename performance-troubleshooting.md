@@ -1,5 +1,3 @@
-# WORK IN PROGRESS - PLACEHOLDER GUIDE
-
 ## Preparation
 
 **In order to troubleshoot potential ElvUI performance issues you need to prepare a few things first.**  
