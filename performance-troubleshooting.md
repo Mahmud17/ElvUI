@@ -17,7 +17,7 @@
 
 ## Section 3 (Coming Soon)
 
-## Links (Coming Soon) (Placeholder Link)
+## Links (Coming Soon) (Placeholder Links)
 
 * [Download the ElvUI Usage plugin](https://github.com/tukui-org/ElvUI/wiki/performance-troubleshooting)
 * [Join our Discord to share your results](https://discord.gg/xFWcfgE)
