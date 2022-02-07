@@ -15,8 +15,8 @@
 3. The other one sorted by `time/call`  
 4. And one of the `/estatus` panel  
 
-# Download links
+# Links
 
-[#1 ElvUI Development Build](https://github.com/tukui-org/ElvUI/archive/refs/heads/development.zip)  
-[#2 ElvUI CPU plugin](https://github.com/Resike/ElvUIDev/archive/refs/heads/master.zip)  
-[#3 Discord invite link](https://discord.gg/xFWcfgE)
+1. [ElvUI Development Build](https://github.com/tukui-org/ElvUI/archive/refs/heads/development.zip)  
+2. [ElvUI CPU plugin](https://github.com/Resike/ElvUIDev/archive/refs/heads/master.zip)  
+3. [Discord invite link](https://discord.gg/xFWcfgE)
