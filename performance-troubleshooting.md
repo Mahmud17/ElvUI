@@ -20,5 +20,5 @@
 # Links
 
 1. [ElvUI Development Build](https://github.com/tukui-org/ElvUI/archive/refs/heads/development.zip)  
-2. [ElvUI CPU plugin](https://github.com/Resike/ElvUIDev/archive/refs/heads/master.zip)  
+2. [ElvUI CPU plugin](https://github.com/Resike/ElvUI_CPU/archive/refs/heads/master.zip)  
 3. [Discord invite link](https://discord.gg/xFWcfgE)
