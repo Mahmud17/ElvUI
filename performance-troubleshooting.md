@@ -14,6 +14,8 @@
 2. One of them sorted by `calls/sec`  
 3. The other one sorted by `time/call`  
 4. And one of the `/estatus` panel  
+> **Finish debugging**
+1. To leave the debug mode, cleanup your cache and re-enable your other AddOns type in chat `/edebug off`  
 
 # Links
 
