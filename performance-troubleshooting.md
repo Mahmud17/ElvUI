@@ -1,7 +1,7 @@
 # ElvUI performance troubleshooting guide
 
 > **Preparation**
-1. Download and install the lates ElvUI build and the ElvUI_CPU plugin (for help see our Install guide in the sidebar)  
+1. Download and install the latest ElvUI build and the ElvUI_CPU plugin (for help see our Install guide in the sidebar)  
 2. Enable Blizzards CPU profiling with the following chat command `/console scriptProfile 1`  
 3. Start the ElvUI debugging mode using the following chat command `/edebug on`   
 4. Open up the profiling window using the following chat command `/ecpu`  
@@ -19,6 +19,6 @@
 
 # Links
 
-1. [Lates ElvUI Build](https://www.tukui.org/download.php?ui=elvui)  
+1. [Latest ElvUI Build](https://www.tukui.org/download.php?ui=elvui)  
 2. [ElvUI CPU plugin](https://github.com/Resike/ElvUI_CPU/archive/refs/heads/master.zip)  
 3. [Discord invite link](https://discord.gg/xFWcfgE)
