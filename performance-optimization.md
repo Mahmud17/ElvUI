@@ -9,7 +9,7 @@ Following with some recommendations and explanations. They will obviously not wo
 
 * `Graphics Quality` can be **10**. It will automatically switch over to **Custom** in our process of tweaking.  
 * `Texture Resolution` can be **High**. Performance impact is almost non-existent and your game will look better.  
-* `Spell Density` should be **Dynamic**. Less effects on your screen. You will still see important effects like healing zones.  
+* `Spell Density` should be **Essential**. Less effects on your screen. You will still see important effects like healing zones.  
 * `Projected Textures` has to be **Enabled**. Otherwise you will miss important void zones and die to boss mechanics.  
 
 > Environment
@@ -20,14 +20,15 @@ Following with some recommendations and explanations. They will obviously not wo
 
 > Effects
 
-* You want `Outline Mode` set to **High** and `Particle Density` atleast **High**. Recommended **Ultra**.  
-* `SSAO` and `Depth Effects` can be **Disabled**.  
-* `Compute Effects` should be **Disabled**.
-* Everything else is personal preference.  
+* `Shadow Quality` can be **Low**.  
+* `Liquid Detail` can be **Low**.  
+* `Particle Density` atleast **High**. Recommended **Ultra**.  
+* `SSAO`, `Depth Effects` and `Compute Effects` should be **Disabled**.  
+* You want `Outline Mode` set to **High**.  
 
 > Example screenshot
 
-![Raid and Battleground](https://i.imgur.com/IwV8oC6.png "System -> Graphics -> Raid and Battleground")
+![Raid and Battleground](https://i.imgur.com/jYmPVEe.png "System -> Graphics -> Raid and Battleground")
 
 ## Step 2: Lua errors
 
