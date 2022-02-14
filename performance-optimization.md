@@ -101,6 +101,7 @@ Lua errors **will always** impact your performance. Even if you have them hidden
 
 This is obviously something people don't like to do but a clean install will improve your stability and performance.  
 Don't backup any files when doing this. Especially not the WTF or Interface folders. You want a full reset.  
+You can export your profile strings, but you should not carry over old files to the new install.  
 
 The best time to perform a full reset is between the Pre-Expansion patch and the full Expansion release.  
 
