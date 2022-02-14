@@ -71,7 +71,8 @@ Lua errors **will always** impact your performance. Even if you have them hidden
 
 > Cooldown Text
 
-* We recommend to use the ElvUI Cooldown Text module instead of AddOns like OmniCC. Our module is optimized for ElvUI frames.  
+* We recommend to use the ElvUI Cooldown Text module instead of AddOns like OmniCC.
+* Our module is optimized for ElvUI frames.  
 
 > DataBars
 
