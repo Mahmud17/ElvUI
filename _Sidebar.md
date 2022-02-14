@@ -7,7 +7,6 @@
 * [Backups](https://www.wowhead.com/backing-up-important-wow-data)
 * [Errors](https://github.com/tukui-org/ElvUI/wiki/errors)
 * [Install](https://github.com/tukui-org/ElvUI/wiki/install)
-* [Performance Troubleshooting](https://github.com/tukui-org/ElvUI/wiki/performance-troubleshooting)
 * [Wowhead](https://www.wowhead.com/guides/elvui-addon-setup-customization)
 
 ## Performance Guides
