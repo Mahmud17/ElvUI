@@ -30,6 +30,11 @@ Following with some recommendations and explanations. They will obviously not wo
 
 ![Raid and Battleground](https://i.imgur.com/jYmPVEe.png "System -> Graphics -> Raid and Battleground")
 
+> Resolution Scale
+
+* You can try a resolution scale lower than 100% combined with the next step. Example: 83%.  
+* `Resample Quality` **FidelityFX Super Resolution 1.0** in the Advanced tab.  
+
 ## Step 2: Lua errors
 
 Lua errors **will always** impact your performance. Even if you have them hidden.  
