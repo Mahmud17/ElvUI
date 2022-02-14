@@ -10,6 +10,11 @@
 * [Performance Troubleshooting](https://github.com/tukui-org/ElvUI/wiki/performance-troubleshooting)
 * [Wowhead](https://www.wowhead.com/guides/elvui-addon-setup-customization)
 
+## Performance Guides
+
+* [How to increase your FPS](https://github.com/tukui-org/ElvUI/wiki/increase-your-fps)
+* [Troubleshooting and Testing](https://github.com/tukui-org/ElvUI/wiki/performance-troubleshooting)
+
 ## Feature Guides
 
 * [Filters](https://github.com/tukui-org/ElvUI/wiki/filters)
