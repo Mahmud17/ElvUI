@@ -28,6 +28,8 @@ Following with some recommendations and explanations. They will obviously not wo
 
 > Example screenshot
 
+* This is the Raid and Battleground tab. Open world content is not affected by this.  
+
 ![Raid and Battleground](https://i.imgur.com/jYmPVEe.png "System -> Graphics -> Raid and Battleground")
 
 > Resolution Scale
