@@ -47,7 +47,7 @@ Lua errors **will always** impact your performance. Even if you have them hidden
 
 > Friendly NamePlates
 
-* You don't want to enable Friendly NamePlates in Raids. Even if you are using the name-only mode with hidden health bars.  
+* You don't want to enable Friendly NamePlates in Raids. Even in name-only mode with hidden health bars.  
 * They have a major performance impact in situations where auras (Buffs and Debuffs) are applied to your Raid.  
 * All the health events in the background will still fire and kill your FPS.  
 * This is a Blizzard bug, because they just set the health bar alpha to 0 instead of fully deactivating them.  
