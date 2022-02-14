@@ -21,7 +21,7 @@ Following with some recommendations and explanations. They will obviously not wo
 > Effects
 
 * You want `Outline Mode` set to **High** and `Particle Density` atleast **High**. Recommended **Ultra**.  
-* `SSAO`, `Depth Effects` can be **Disabled**.  
+* `SSAO` and `Depth Effects` can be **Disabled**.  
 * `Compute Effects` should be **Disabled**.
 * Everything else is personal preference.  
 
