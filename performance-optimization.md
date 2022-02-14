@@ -35,6 +35,11 @@ Following with some recommendations and explanations. They will obviously not wo
 * You can try a resolution scale lower than 100% combined with the next step. Example: 83%.  
 * `Resample Quality` **FidelityFX Super Resolution 1.0** in the Advanced tab.  
 
+> Console commands for Raid effects
+
+* `/console RAIDWaterDetail 0` (Default is 0)  
+* `/console RAIDweatherDensity 0` (Default is 3)  
+
 ## Step 2: Lua errors
 
 Lua errors **will always** impact your performance. Even if you have them hidden.  
