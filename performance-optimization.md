@@ -22,7 +22,7 @@ Following with some recommendations and explanations. They will obviously not wo
 
 * `Shadow Quality` can be **Low**.  
 * `Liquid Detail` can be **Low**.  
-* `Particle Density` atleast **High**. Recommended **Ultra**.  
+* `Particle Density` atleast **High**. Recommended **Ultra** if your System is good.  
 * `SSAO`, `Depth Effects` and `Compute Effects` should be **Disabled**.  
 * You want `Outline Mode` set to **High**.  
 
