@@ -8,9 +8,9 @@ Following with some recommendations and explanations. They will obviously not wo
 > General
 
 * `Graphics Quality` can be **10**. It will automatically switch over to **Custom** in our process of tweaking.  
-* `Texture Resolution` can be **High**. The performance impact is almost non-existent and your game will not look ugly this way.  
-* `Spell Density` should be **Dynamic**. Less effects and clutter on your screen. You will still see important effects like healing zones.  
-* `Projected Textures` has to be **Enabled**. Its a must. Otherwise you will miss important void zones and die to boss mechanics.  
+* `Texture Resolution` can be **High**. Performance impact is almost non-existent and your game will look better.  
+* `Spell Density` should be **Dynamic**. Less effects on your screen. You will still see important effects like healing zones.  
+* `Projected Textures` has to be **Enabled**. Otherwise you will miss important void zones and die to boss mechanics.  
 
 > Environment
 
