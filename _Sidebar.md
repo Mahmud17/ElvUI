@@ -11,7 +11,7 @@
 
 ## Performance Guides
 
-* [How to increase your FPS](https://github.com/tukui-org/ElvUI/wiki/increase-your-fps)
+* [How to increase your FPS](https://github.com/tukui-org/ElvUI/wiki/performance-optimization)
 * [Troubleshooting and Testing](https://github.com/tukui-org/ElvUI/wiki/performance-troubleshooting)
 
 ## Feature Guides
