@@ -32,6 +32,11 @@ Following with some recommendations and explanations. They will obviously not wo
 
 ![Raid and Battleground](https://i.imgur.com/jYmPVEe.png "System -> Graphics -> Raid and Battleground")
 
+> Anti-Aliasing
+
+* Turn it off. In your Graphics tab top left. (Set to "None").
+* You will immediately see the difference if you look at player and NPC names.
+
 > Resolution Scale
 
 * You can try a resolution scale lower than 100% combined with the next step. Example: 83%.  
