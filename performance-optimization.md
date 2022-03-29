@@ -34,13 +34,14 @@ Following with some recommendations and explanations. They will obviously not wo
 
 > Anti-Aliasing
 
-* Turn it off. In your Graphics tab top left. (Set to "None").
-* You will immediately see the difference if you look at player and NPC names.
+* Turn it off. In your Graphics tab top left. (Set to "None").  
+* You will immediately see the difference if you look at player and NPC names.  
 
 > Resolution Scale
 
 * You can try a resolution scale lower than 100% combined with the next step. Example: 83%.  
 * `Resample Quality` **FidelityFX Super Resolution 1.0** in the Advanced tab.  
+* `Resample Sharpness` set it to 0.0 (left side of the page).  
 
 > Console commands for Raid effects
 
