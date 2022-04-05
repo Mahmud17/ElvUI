@@ -2,7 +2,7 @@
 
 ## Download
 
-https://filepost.io/d/qQLBg81ALS  
+https://filepost.io/d/aEkk4PJFgR
 
 If you have questions or comments about this framework then feel free to post them in the offtopic section of our Discord.  
 
