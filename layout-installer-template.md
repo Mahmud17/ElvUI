@@ -8,7 +8,7 @@ I will explain what steps you need to take, and what code you need to fill in or
 
 If you don't need help, or if you just want to get your hands on the framework to look at the code before you go any further, then you can grab the addon template here:  
 
-https://filepost.io/d/TkBNJsn895  
+https://filepost.io/d/z3TXFB9NsF  
 
 ---
 
