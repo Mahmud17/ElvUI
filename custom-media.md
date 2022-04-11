@@ -18,9 +18,19 @@ Run MyMedia.bat again to create the MyMedia.lua file, which contains the necessa
 
 ## Manual Method
 
-Create a folder named "SharedMedia_MyMedia" inside your addons folder (World of Warcraft / Interface / Addons / SharedMedia_MyMedia)  
+Create a folder named "SharedMedia_MyMedia" inside your addons folder (World of Warcraft / Interface / AddOns / SharedMedia_MyMedia)  
 Create subfolders named "background", "border", "font", "sound" and "statusbar"  
 Place your media files into the corresponding folders  
+Create a new text file called "SharedMedia_MyMedia.toc".
+Open the file and insert the following code:
+
+```
+## Interface: 90200
+## Title: SharedMedia_MyMedia
+## Dependencies: SharedMedia
+MyMedia.lua
+```
+
 Create a new text file called "MyMedia.lua", then remove the .txt from the name so the extension becomes .lua.  
 Open the file and insert the following code:  
 
@@ -59,10 +69,10 @@ To add details about more than one item, just add another line to that section, 
 ## Manual Method: Examples
 
 ```Lua
-LSM:Register("background", "my background's name", [[Interface\Addons\SharedMedia_MyMedia\background\mybackground.tga]])
-LSM:Register("border", "my border's name", [[Interface\Addons\SharedMedia_MyMedia files\myborder.tga]])
-LSM:Register("font", "my font's name", [[Interface\Addons\SharedMedia_MyMedia\font\myfont.ttf]])
-LSM:Register("font", "my friend's font", [[Interface\Addons\SharedMedia_MyMedia\font\friendsfont.ttf]])
-LSM:Register("sound", "my sound's name", [[Interface\Addons\SharedMedia_MyMedia\sound\mysound.mp3]])
+LSM:Register("background", "my background's name", [[Interface\AddOns\SharedMedia_MyMedia\background\mybackground.tga]])
+LSM:Register("border", "my border's name", [[Interface\AddOns\SharedMedia_MyMedia files\myborder.tga]])
+LSM:Register("font", "my font's name", [[Interface\AddOns\SharedMedia_MyMedia\font\myfont.ttf]])
+LSM:Register("font", "my friend's font", [[Interface\AddOns\SharedMedia_MyMedia\font\friendsfont.ttf]])
+LSM:Register("sound", "my sound's name", [[Interface\AddOns\SharedMedia_MyMedia\sound\mysound.mp3]])
 LSM:Register("statusbar", "my statusbar texture's name", [[Interface\Addons\SharedMedia_MyMedia\statusbar\mytexture.tga]])
 ```
