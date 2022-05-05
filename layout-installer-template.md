@@ -44,7 +44,6 @@ Make sure you include the entire error text you get (if any) and/or explain in d
 If you just want to see what the code looks like without downloading the addon itself, then you can see the contents of the included files here.  
 
 ```Lua
-ElvUI_LayoutInstaller.toc
 ## Interface: 80300
 ## Author: Blazeflack
 ## Version: 1.00
