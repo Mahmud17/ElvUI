@@ -50,7 +50,7 @@ P["MyPlugin"] = {
 function MyPlugin:Update()
 	local enabled = E.db.MyPlugin.SomeToggleOption
 	local range = E.db.MyPlugin.SomeRangeOption
-	
+
 	if enabled then
 		print(range)
 	else
