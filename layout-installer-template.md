@@ -52,6 +52,8 @@ ElvUI_LayoutInstaller.toc
 ## Notes: Contains layouts from SomePerson
 ## RequiredDeps: ElvUI
 ## DefaultState: enabled
+
+ElvUI_PluginFramework.lua
 ```
 
 ## Code.lua File
