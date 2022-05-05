@@ -2,7 +2,7 @@
 
 ## Download
 
-https://filepost.io/d/aEkk4PJFgR
+[MyPluginName.zip](https://github.com/Repooc/ElvUI-Templates/releases/download/1.0/MyPluginName.zip)
 
 If you have questions or comments about this framework then feel free to post them in the offtopic section of our Discord.  
 
