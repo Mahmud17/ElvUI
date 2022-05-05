@@ -19,6 +19,8 @@ The .toc file tells the WoW client about your addon, and tells it which files yo
 ## Title: |cff1784d1ElvUI|r |cff00b3ffMyPluginName|r
 ## Notes: ElvUI Plugin Framework.
 ## RequiredDeps: ElvUI
+
+ElvUI_PluginFramework.lua
 ```
 
 ## ElvUI_PluginFramework.lua file
