@@ -8,7 +8,7 @@ I will explain what steps you need to take, and what code you need to fill in or
 
 If you don't need help, or if you just want to get your hands on the framework to look at the code before you go any further, then you can grab the addon template here:  
 
-https://filepost.io/d/z3TXFB9NsF  
+[MyLayoutInstallerName.zip](https://github.com/Repooc/ElvUI-Templates/releases/download/1.0/MyLayoutInstallerName.zip)  
 
 ---
 
@@ -39,7 +39,7 @@ Install the addon and test it, or try to add more steps to the installer or modi
 If you experience errors after performing the steps outlined above, or if you need help modifying the framework further, then please post in the offtopic section of our Discord.  
 Make sure you include the entire error text you get (if any) and/or explain in detail what you need help to accomplish.  
 
-## MyPluginName.toc File
+## MyLayoutInstallerName.toc File
 
 If you just want to see what the code looks like without downloading the addon itself, then you can see the contents of the included files here.  
 
