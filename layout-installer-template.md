@@ -53,7 +53,7 @@ ElvUI_LayoutInstaller.toc
 ## RequiredDeps: ElvUI
 ## DefaultState: enabled
 
-ElvUI_PluginFramework.lua
+Code.lua
 ```
 
 ## Code.lua File
