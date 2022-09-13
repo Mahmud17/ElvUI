@@ -10,10 +10,7 @@ and interfaces for World of Warcraft including the very popular user interfaces 
 
 **Downloads:**  
 
-[ElvUI for Retail](https://www.tukui.org/download.php?ui=elvui)  
-[ElvUI for TBC](https://www.tukui.org/classic-tbc-addons.php?id=2)  
-[ElvUI for Classic](https://www.tukui.org/classic-addons.php?id=2)  
-[ElvUI for PTR](https://github.com/tukui-org/ElvUI/archive/refs/heads/ptr.zip)  
+[ElvUI for all WoW flavors](https://www.tukui.org/download.php?ui=elvui)  
 
 *Note: We only support official Blizzard servers. No private servers.  
 
