@@ -230,12 +230,12 @@ P[MyPluginName] = {}
 
 -- This function will handle initialization of the addon
 function mod:Initialize()
-	--Initiate installation process if ElvUI install is complete and our plugin install has not yet been run
+	-- Initiate installation process if ElvUI install is complete and our plugin install has not yet been run
 	if E.private.install_complete and E.db[MyPluginName].install_version == nil then
 		E:GetModule("PluginInstaller"):Queue(InstallerData)
 	end
 	
-	--Insert our options table when ElvUI config is loaded
+	-- Insert our options table when ElvUI config is loaded
 	EP:RegisterPlugin(addon, InsertOptions)
 end
 
