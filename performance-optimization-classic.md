@@ -1,6 +1,6 @@
-## Step 1: System - Graphics - Raid and Battleground
+## Step 1: Enable System - Graphics - Raid and Battleground
 
-First of all you want to enable the checkbox **"Enable Raid and Battleground Settings"** and then  
+First of all you have to enable the checkbox **"Enable Raid and Battleground Settings"** and then  
 switch over to the tab **"Raid and Battleground"** to setup your graphics quality in instance content.  
 
 Following with some recommendations and explanations. They will obviously not work for every system and setup.  
@@ -24,7 +24,7 @@ Following with some recommendations and explanations. They will obviously not wo
 * `Liquid Detail` can be **Low**.  
 * `Particle Density` atleast **High**. Recommended **Ultra** if your System is good.  
 * `SSAO`, `Depth Effects` and `Compute Effects` should be **Disabled**.  
-* You want `Outline Mode` set to **High**.  
+* I suggest you set `Outline Mode` to **High**.  
 
 > Example screenshot
 
@@ -34,14 +34,15 @@ Following with some recommendations and explanations. They will obviously not wo
 
 > Anti-Aliasing
 
-* Turn it off. In your Graphics tab top left. (Set to "None").  
+* Turn it off for 1080p or higher. In your Graphics tab top left. (Set to "None").  
 * You will immediately see the difference if you look at player and NPC names.  
 
 > Resolution Scale (Big FPS!)
 
-* You can try a resolution scale lower than 100% combined with the next step. Example: 83%.  
-* `Resample Quality` **FidelityFX Super Resolution 1.0** in the Advanced tab.  
-* `Resample Sharpness` set it to 0.0 (right side of the page).  
+* You can use a lower resolution scale and upscale it back to a crisp clean look.  
+* Start at `Resolution Scale` of 83% and adjust if needed.
+* `Resample Quality` set it to **FidelityFX Super Resolution 1.0** in the Advanced tab.  
+* `Resample Sharpness` set it to 0.00 (right side of the page) (Default is 0.2).  
 
 > Console commands for Raid effects
 
@@ -50,7 +51,7 @@ Following with some recommendations and explanations. They will obviously not wo
 
 ## Step 2: Lua errors
 
-Lua errors **will always** impact your performance. Even if you have them hidden.  
+Lua errors **will always** impact your performance. Even if you disable or hide them.  
 
 > Blizzard Console Variable
 
@@ -67,10 +68,10 @@ Lua errors **will always** impact your performance. Even if you have them hidden
 
 > Friendly NamePlates
 
-* You don't want to enable Friendly NamePlates in Raids. Even in name-only mode with hidden health bars.  
+* You should turn off Friendly NamePlates in Raids using the hotkey (Default is Shift-V). Even in name-only mode with hidden health bars.  
 * They have a major performance impact in situations where auras (Buffs and Debuffs) are applied to your Raid.  
-* All the health events in the background will still fire and kill your FPS.  
-* This is a Blizzard bug, because they just set the health bar alpha to 0 instead of fully deactivating them.  
+* All the health events in the background will still fire and kill your FPS (Roughly a 15 to 20 FPS loss for low-mid systems).  
+* This is a Blizzard bug. They just set the health bar alpha to 0 instead of fully deactivating them.  
 
 > Profiling
 
@@ -112,7 +113,7 @@ Lua errors **will always** impact your performance. Even if you have them hidden
 
 * Disable **Smooth Bars** in the General tab of UnitFrames.  
 * The bigger your **Filter Priority** for Buffs and Debuffs, the higher the performance impact. Try to optimize them.  
-* Do not use 3D **Portraits**.  
+* Do not use **Portraits**.  
 * Do not use **Heal Prediction** for all frames if you are for example a DPS or Tank and don't need the information.  
 
 ## Bonus
@@ -120,9 +121,16 @@ Lua errors **will always** impact your performance. Even if you have them hidden
 **It is highly recommended to do a full reset of your World of Warcraft installation for each expansion release.**  
 
 This is obviously something people don't like to do but a clean install will improve your stability and performance.  
-Don't backup any files when doing this. Especially not the WTF or Interface folders. You want a full reset.  
+Don't backup any files when doing this. Especially not the WTF or Interface folders. You have to do a full reset.  
 You can export your profile strings, but you should not carry over old files to the new install.  
 Your keybinds and actionbar spell placements will not reset. They are stored on Blizzards server.  
+
+> How to do a full reset
+
+* Uninstall WoW in your Battle.net client.  
+* Close the Battle.net Client.  
+* Go in your drive and delete the leftover `World of Warcraft` folder.
+* Log back in to the Battle.net Client and start a fresh download.
 
 The best time to perform a full reset is between the Pre-Expansion patch and the full Expansion release.  
 
