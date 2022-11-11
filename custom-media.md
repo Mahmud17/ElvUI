@@ -6,12 +6,12 @@ Download and install SharedMedia ( https://www.curseforge.com/wow/addons/sharedm
 
 ## Automatic Method (For Windows)
 
-Open the SharedMedia folder (**World of Warcraft / Interface / Addons / SharedMedia**) and rename MyMedia.bat.txt  
+Open the SharedMedia folder ( `Interface / Addons / SharedMedia` ) and rename MyMedia.bat.txt  
 to MyMedia.bat make sure you have Windows set to show all file extensions.  
 
 Run MyMedia.bat to create the necessary folders  
 
-Put your media files into the sub-folders found at: **World of Warcraft / Interface / Addons / SharedMedia_MyMedia**  
+Put your media files into the sub-folders found at: `Interface / Addons / SharedMedia_MyMedia`  
 
 Run MyMedia.bat again to create the MyMedia.lua file, which contains the necessary code to register your files  
 **Optional:** If you want to edit the in-game name of your newly added media, then open the MyMedia.lua file and change the text in the 2nd set of quotes (see image 5)  
