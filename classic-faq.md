@@ -1,12 +1,3 @@
-## Known issues and ToDo list
-• None  
-
-
-## Blizzard issues
-• Heal Prediction API only works on direct heals, which means HoTs are broken  
-• See https://github.com/Stanzilla/WoWUIBugs/issues/163  
-
-
 ## General Questions
 
 **Current version of ElvUI Classic?**  
@@ -15,7 +6,7 @@ Please check your version number on top of /ec or /estatus against the most rece
 
 **My ElvUI doesn't load / I can't open my ElvUI options / ElvUI broken after update**  
 Don't install AddOns while WoW is running. WoW doesn't register addon changes until you exit the game and restart it.  
-Check the capitalization of your ElvUI folders, case matters: "ElvUI" and "ElvUI_OptionsUI"  
+Check the capitalization of your ElvUI folders, case matters: `ElvUI` | `ElvUI_Options` | `ElvUI_Libraries`  
 
 **Can I use my retail profile in Classic?**  
 Yes you can! Just export your retail profile ( /ec • Profiles • Export Profile • Export Now ) and import it  
