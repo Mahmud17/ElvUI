@@ -34,15 +34,24 @@ Following with some recommendations and explanations. They will obviously not wo
 
 > Anti-Aliasing
 
-* Turn it off for 1080p or higher. In your Graphics tab top left. (Set to "None").  
-* You will immediately see the difference if you look at player and NPC names.  
+* Turn it off for 1080p or higher. At the top of the Graphics section (Set to "None").  
+* Alternatively you can use `Multisample Techniques` and set it to **4x** or **8x**.  
+* Enable `Multisample Alpha-Test` if you decide to use **4x** or **8x**.  
 
-> Resolution Scale (Big FPS!)
+> Render Scale (Big FPS!)
 
-* You can use a lower resolution scale and upscale it back to a crisp clean look.  
-* Start at `Resolution Scale` of 83% and adjust if needed.
-* `Resample Quality` set it to **FidelityFX Super Resolution 1.0** in the Advanced tab.  
-* `Resample Sharpness` set it to 0.00 (right side of the page) (Default is 0.2).  
+* You can use a lower render scale and upscale it back to a crisp clean look.  
+* Start at `Render Scale` of 83% and adjust if needed.
+* Set `Resample Quality` to **FidelityFX Super Resolution 1.0** at the bottom of the Graphics tab.  
+* Set `Resample Sharpness` to **0** otherwise your screen might look blurry (Default is 0.2).  
+
+> Advanced tweaking
+
+* Disable `Ray Traced Shadows` unless you are using a 3090Ti or 4000 series.  
+* Use the `Ambient Occlusion Type` **FidelityFX CACAO** for the quality of lightning effects.  
+* Disable `Target FPS`.
+* Don't use the ingame FPS limiter. If you need to limit your max FPS then do it in your driver control panel.  
+
 
 > Console commands for Raid effects
 
