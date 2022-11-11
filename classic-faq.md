@@ -1,17 +1,8 @@
 ## General Questions
 
-**Current version of ElvUI Classic?**  
-You can check the latest version and read the changelog here: https://www.tukui.org/classic-addons.php?id=2  
-Please check your version number on top of /ec or /estatus against the most recent version!  
-
-**My ElvUI doesn't load / I can't open my ElvUI options / ElvUI broken after update**  
-Don't install AddOns while WoW is running. WoW doesn't register addon changes until you exit the game and restart it.  
-Check the capitalization of your ElvUI folders, case matters: `ElvUI` | `ElvUI_Options` | `ElvUI_Libraries`  
-
-**Can I use my retail profile in Classic?**  
-Yes you can! Just export your retail profile ( /ec • Profiles • Export Profile • Export Now ) and import it  
-in ElvUI Classic ( /ec • Profiles • Import Profile • Import Now ) and you are good to go.  
-
+**Can I use my ElvUI profile for all WoW versions ?**  
+Yes. Just use the export & import functions in the Profiles section.  
+Note: Don't forget to export the private tab under "Choose What To Export" aswell.  
 
 ## Chat Questions
 
