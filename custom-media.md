@@ -6,9 +6,13 @@ Download and install SharedMedia ( https://www.curseforge.com/wow/addons/sharedm
 
 ## Automatic Method (For Windows)
 
-Open the SharedMedia folder (**World of Warcraft / Interface / Addons / SharedMedia**) and rename MyMedia.bat.txt to MyMedia.bat make sure you have Windows set to show all file extensions.  
+Open the SharedMedia folder (**World of Warcraft / Interface / Addons / SharedMedia**) and rename MyMedia.bat.txt  
+to MyMedia.bat make sure you have Windows set to show all file extensions.  
+
 Run MyMedia.bat to create the necessary folders  
+
 Put your media files into the sub-folders found at: **World of Warcraft / Interface / Addons / SharedMedia_MyMedia**  
+
 Run MyMedia.bat again to create the MyMedia.lua file, which contains the necessary code to register your files  
 **Optional:** If you want to edit the in-game name of your newly added media, then open the MyMedia.lua file and change the text in the 2nd set of quotes (see image 5)  
 
@@ -18,7 +22,8 @@ Run MyMedia.bat again to create the MyMedia.lua file, which contains the necessa
 
 ## Manual Method
 
-Create a folder named "SharedMedia_MyMedia" inside your addons folder (World of Warcraft / Interface / AddOns / SharedMedia_MyMedia)  
+Create a folder named "SharedMedia_MyMedia" inside your addons folder  
+( `Interface / AddOns / SharedMedia_MyMedia` )  
 Create subfolders named "background", "border", "font", "sound" and "statusbar"  
 Place your media files into the corresponding folders  
 Create a new text file called "SharedMedia_MyMedia.toc".
@@ -28,6 +33,7 @@ Open the file and insert the following code:
 ## Interface: 100000
 ## Title: SharedMedia_MyMedia
 ## Dependencies: SharedMedia
+
 MyMedia.lua
 ```
 
