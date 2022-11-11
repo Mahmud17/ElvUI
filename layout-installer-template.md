@@ -44,11 +44,11 @@ Make sure you include the entire error text you get (if any) and/or explain in d
 If you just want to see what the code looks like without downloading the addon itself, then you can see the contents of the included files here.  
 
 ```Lua
-## Interface: 80300
+## Interface: 100000
 ## Author: Blazeflack
 ## Version: 1.00
 ## Title: |cff1784d1ElvUI|r |cff4beb2cLayout Installer|r
-## Notes: Contains layouts from SomePerson
+## Notes: Contains layouts from YourName
 ## RequiredDeps: ElvUI
 ## DefaultState: enabled
 
@@ -58,11 +58,11 @@ Code.lua
 ## Code.lua File
 
 ```Lua
---Don't worry about this
+-- Don't worry about this
 local addon, ns = ...
 local Version = GetAddOnMetadata(addon, "Version")
 
---Cache Lua / WoW API
+-- Cache Lua / WoW API
 local format = string.format
 local GetCVarBool = GetCVarBool
 local ReloadUI = ReloadUI
@@ -71,27 +71,25 @@ local StopMusic = StopMusic
 -- These are things we do not cache
 -- GLOBALS: PluginInstallStepComplete, PluginInstallFrame
 
---Change this line and use a unique name for your plugin.
+-- Change this line and use a unique name for your plugin.
 local MyPluginName = "PUT_YOUR_UNIQUE_NAME_HERE"
 
---Create references to ElvUI internals
+-- Create references to ElvUI internals
 local E, L, V, P, G = unpack(ElvUI)
 
---Create reference to LibElvUIPlugin
+-- Create reference to LibElvUIPlugin
 local EP = LibStub("LibElvUIPlugin-1.0")
 
---Create a new ElvUI module so ElvUI can handle initialization when ready
-local mod = E:NewModule(MyPluginName, "AceHook-3.0", "AceEvent-3.0", "AceTimer-3.0");
+-- Create a new ElvUI module so ElvUI can handle initialization when ready
+local mod = E:NewModule(MyPluginName, "AceHook-3.0", "AceEvent-3.0", "AceTimer-3.0")
 
---This function will hold your layout settings
+-- This function will hold your layout settings
 local function SetupLayout(layout)
 	--[[
 	--	PUT YOUR EXPORTED PROFILE/SETTINGS BELOW HERE
 	--]]
 
 	--LAYOUT GOES HERE
-
-
 
 	--[[
 		--If you want to modify the base layout according to
@@ -105,18 +103,19 @@ local function SetupLayout(layout)
 		end
 	--]]
 
-
 	--[[
 	--	This section at the bottom is just to update ElvUI and display a message
 	--]]
-	--Update ElvUI
+
+	-- Update ElvUI
 	E:UpdateAll(true)
-	--Show message about layout being set
+
+	-- Show message about layout being set
 	PluginInstallStepComplete.message = "Layout Set"
 	PluginInstallStepComplete:Show()
 end
 
---This function is executed when you press "Skip Process" or "Finished" in the installer.
+-- This function is executed when you press "Skip Process" or "Finished" in the installer.
 local function InstallComplete()
 	if GetCVarBool("Sound_EnableMusic") then
 		StopMusic()
@@ -128,12 +127,12 @@ local function InstallComplete()
 	ReloadUI()
 end
 
---This is the data we pass on to the ElvUI Plugin Installer.
---The Plugin Installer is reponsible for displaying the install guide for this layout.
+-- This is the data we pass on to the ElvUI Plugin Installer.
+-- The Plugin Installer is reponsible for displaying the install guide for this layout.
 local InstallerData = {
 	Title = format("|cff4beb2c%s %s|r", MyPluginName, "Installation"),
 	Name = MyPluginName,
-	--tutorialImage = "Interface\\AddOns\\MyAddOn\\logo.tga", --If you have a logo you want to use, otherwise it uses the one from ElvUI
+	-- tutorialImage = "Interface\\AddOns\\MyAddOn\\logo.tga", --If you have a logo you want to use, otherwise it uses the one from ElvUI
 	Pages = {
 		[1] = function()
 			PluginInstallFrame.SubTitle:SetFormattedText("Welcome to the installation for %s.", MyPluginName)
@@ -178,7 +177,7 @@ local InstallerData = {
 	StepTitleTextJustification = "RIGHT",
 }
 
---This function holds the options table which will be inserted into the ElvUI config
+-- This function holds the options table which will be inserted into the ElvUI config
 local function InsertOptions()
 	E.Options.args.MyPluginName = {
 		order = 100,
@@ -226,10 +225,10 @@ local function InsertOptions()
 	}
 end
 
---Create a unique table for our plugin
+-- Create a unique table for our plugin
 P[MyPluginName] = {}
 
---This function will handle initialization of the addon
+-- This function will handle initialization of the addon
 function mod:Initialize()
 	--Initiate installation process if ElvUI install is complete and our plugin install has not yet been run
 	if E.private.install_complete and E.db[MyPluginName].install_version == nil then
@@ -240,6 +239,6 @@ function mod:Initialize()
 	EP:RegisterPlugin(addon, InsertOptions)
 end
 
---Register module with callback so it gets initialized when ready
+-- Register module with callback so it gets initialized when ready
 E:RegisterModule(mod:GetName())
 ```
