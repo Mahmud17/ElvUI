@@ -25,7 +25,7 @@ Create a new text file called "SharedMedia_MyMedia.toc".
 Open the file and insert the following code:
 
 ```
-## Interface: 90200
+## Interface: 100000
 ## Title: SharedMedia_MyMedia
 ## Dependencies: SharedMedia
 MyMedia.lua
@@ -44,19 +44,19 @@ local LSM = LibStub("LibSharedMedia-3.0")
 
 -- START of the section that you should be editing
 --
---    NB: any line beginning with "--" is ignored - so the lines
---    below are just comments!
+-- NB: any line beginning with "--" is ignored - so the lines
+-- below are just comments!
 --
 
---background:
+-- Background:
 
---border:
+-- Border:
 
---font:
+-- Font:
 
---sound:
+-- Sound:
 
---statusbar:
+-- Statusbar:
 
 -- END of the section that you should be editing
 ```
