@@ -1,12 +1,3 @@
-## Known issues and ToDo list
-• None  
-
-
-## Blizzard issues
-• Heal Prediction API only works on direct heals, which means HoTs are broken  
-• See https://github.com/Stanzilla/WoWUIBugs/issues/163  
-
-
 ## General Questions
 
 **Can I use my ElvUI profile for all WoW versions ?**  
