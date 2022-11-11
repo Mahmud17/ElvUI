@@ -1,7 +1,7 @@
-## Step 1: Enable System - Graphics - Raid and Battleground
+## Step 1: Enable System - Graphics - Raid Graphics Quality
 
-First of all you have to enable the checkbox **"Enable Raid and Battleground Settings"** and then  
-switch over to the tab **"Raid and Battleground"** to setup your graphics quality in instance content.  
+First of all you have to enable the checkbox **"Raid Graphics Quality"** and then  
+click on the **"Raid and Battleground"** bar to setup your graphics quality in instance content.  
 
 Following with some recommendations and explanations. They will obviously not work for every system and setup.  
 
@@ -20,17 +20,17 @@ Following with some recommendations and explanations. They will obviously not wo
 
 > Effects
 
-* `Shadow Quality` can be **Low**.  
-* `Liquid Detail` can be **Low**.  
-* `Particle Density` atleast **High**. Recommended **Ultra** if your System is good.  
+* `Shadow Quality` should be **Low**.  
+* `Liquid Detail` should be **Low**.  
+* `Particle Density` atleast **High**. Recommended **Ultra** for raiding.  
 * `SSAO`, `Depth Effects` and `Compute Effects` should be **Disabled**.  
 * I suggest you set `Outline Mode` to **High**.  
 
 > Example screenshot
 
-* This is the Raid and Battleground tab. Open world content is not affected by this.  
+* This is the Raid and Battleground section. Open world content is not affected by this.  
 
-![Raid and Battleground](https://i.imgur.com/jYmPVEe.png "System -> Graphics -> Raid and Battleground")
+![Raid and Battleground](https://i.imgur.com/v7nvdd8.png "System -> Graphics -> Raid and Battleground")
 
 > Anti-Aliasing
 
