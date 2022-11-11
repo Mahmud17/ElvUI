@@ -9,7 +9,7 @@ Delete your existing `ElvUI` | `ElvUI_Options` | `ElvUI_Libraries` folders from 
 
 Open the windows command prompt as admin. Type in the windows search: **CMD**  
 
-![Image 1](https://i.imgur.com/LGiZBn4.png "Image 1")
+![Image 1](https://i.imgur.com/5YqQR8Y.png "Image 1")
 
 In the Command Prompt use the `mklink /D` command ( Symlink ) ( /D for an entire folder )  
 
