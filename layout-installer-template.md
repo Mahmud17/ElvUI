@@ -107,8 +107,8 @@ local function SetupLayout(layout)
 	--	This section at the bottom is just to update ElvUI and display a message
 	--]]
 
-	-- Update ElvUI
-	E:UpdateAll()
+	-- Stagger Update ElvUI
+	E:StaggeredUpdateAll()
 
 	-- Show message about layout being set
 	PluginInstallStepComplete.message = "Layout Set"
