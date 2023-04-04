@@ -44,11 +44,11 @@ Make sure you include the entire error text you get (if any) and/or explain in d
 If you just want to see what the code looks like without downloading the addon itself, then you can see the contents of the included files here.  
 
 ```Lua
-## Interface: 100000
-## Author: Blazeflack
+## Interface: 100007
+## Author: YourNameHere
 ## Version: 1.00
 ## Title: |cff1784d1ElvUI|r |cff4beb2cLayout Installer|r
-## Notes: Contains layouts from YourName
+## Notes: Contains layouts from YourNameHere
 ## RequiredDeps: ElvUI
 ## DefaultState: enabled
 
@@ -58,18 +58,16 @@ Code.lua
 ## Code.lua File
 
 ```Lua
--- Don't worry about this
-local addon, ns = ...
-local Version = GetAddOnMetadata(addon, "Version")
-
 -- Cache Lua / WoW API
 local format = string.format
 local GetCVarBool = GetCVarBool
 local ReloadUI = ReloadUI
 local StopMusic = StopMusic
+local GetAddOnMetadata = (C_AddOns and C_AddOns.GetAddOnMetadata) or GetAddOnMetadata
 
--- These are things we do not cache
--- GLOBALS: PluginInstallStepComplete, PluginInstallFrame
+-- Don't worry about this
+local addon, ns = ...
+local Version = GetAddOnMetadata(addon, "Version")
 
 -- Change this line and use a unique name for your plugin.
 local MyPluginName = "PUT_YOUR_UNIQUE_NAME_HERE"
@@ -81,33 +79,28 @@ local E, L, V, P, G = unpack(ElvUI)
 local EP = LibStub("LibElvUIPlugin-1.0")
 
 -- Create a new ElvUI module so ElvUI can handle initialization when ready
-local mod = E:NewModule(MyPluginName, "AceHook-3.0", "AceEvent-3.0", "AceTimer-3.0")
+local mod = E:NewModule(MyPluginName, "AceHook-3.0", "AceEvent-3.0", "AceTimer-3.0");
 
 -- This function will hold your layout settings
 local function SetupLayout(layout)
-	--[[
-	--	PUT YOUR EXPORTED PROFILE/SETTINGS BELOW HERE
-	--]]
 
-	--LAYOUT GOES HERE
+	-- PUT YOUR EXPORTED PROFILE/SETTINGS BELOW HERE
 
-	--[[
-		--If you want to modify the base layout according to
+	-- LAYOUT GOES HERE
+
+		-- If you want to modify the base layout according to
 		-- certain conditions then this is how you could do it
 		if layout == "tank" then
-			--Make some changes to the layout posted above
+			-- Make some changes to the layout posted above
 		elseif layout == "dps" then
-			--Make some other changes
+			-- Make some other changes
 		elseif layout == "healer" then
-			--Make some different changes
+			-- Make some different changes
 		end
-	--]]
 
-	--[[
-	--	This section at the bottom is just to update ElvUI and display a message
-	--]]
+	-- This section at the bottom is just to update ElvUI and display a message
 
-	-- Stagger Update ElvUI
+	-- Update ElvUI
 	E:StaggeredUpdateAll()
 
 	-- Show message about layout being set
@@ -121,7 +114,7 @@ local function InstallComplete()
 		StopMusic()
 	end
 
-	--Set a variable tracking the version of the addon when layout was installed
+	-- Set a variable tracking the version of the addon when layout was installed
 	E.db[MyPluginName].install_version = Version
 
 	ReloadUI()
@@ -132,7 +125,8 @@ end
 local InstallerData = {
 	Title = format("|cff4beb2c%s %s|r", MyPluginName, "Installation"),
 	Name = MyPluginName,
-	-- tutorialImage = "Interface\\AddOns\\MyAddOn\\logo.tga", --If you have a logo you want to use, otherwise it uses the one from ElvUI
+	-- Uncomment the line below f you have a logo you want to use, otherwise it uses the one from ElvUI
+	-- tutorialImage = "Interface\\AddOns\\MyAddOn\\logo.tga",
 	Pages = {
 		[1] = function()
 			PluginInstallFrame.SubTitle:SetFormattedText("Welcome to the installation for %s.", MyPluginName)
@@ -219,7 +213,7 @@ local function InsertOptions()
 				type = "execute",
 				name = "Install",
 				desc = "Run the installation process.",
-				func = function() E:GetModule("PluginInstaller"):Queue(InstallerData); E:ToggleOptionsUI(); end,
+				func = function() E:GetModule("PluginInstaller"):Queue(InstallerData); E:ToggleOptions(); end,
 			},
 		},
 	}
@@ -234,7 +228,7 @@ function mod:Initialize()
 	if E.private.install_complete and E.db[MyPluginName].install_version == nil then
 		E:GetModule("PluginInstaller"):Queue(InstallerData)
 	end
-	
+
 	-- Insert our options table when ElvUI config is loaded
 	EP:RegisterPlugin(addon, InsertOptions)
 end
