@@ -13,8 +13,8 @@ You can see the actual code and guidelines on how to use it below.
 The .toc file tells the WoW client about your addon, and tells it which files you would like it to load.  
 
 ```Lua
-## Interface: 100000
-## Author: YourName
+## Interface: 100007
+## Author: YourNameHere
 ## Version: 1.00
 ## Title: |cff1784d1ElvUI|r |cff00b3ffMyPluginName|r
 ## Notes: ElvUI Plugin Framework.
@@ -28,13 +28,10 @@ ElvUI_PluginFramework.lua
 The ElvUI_PluginFramework.lua file is where the actual framework code is kept.  
 
 ```Lua
---[[
-	This is a framework showing how to create a plugin for ElvUI.
-	It creates some default options and inserts a GUI table to the ElvUI Config.
-	If you have questions then ask in the Tukui lua section: https://www.tukui.org/forum/viewforum.php?f=10
-]]
+-- Don't worry about this
+local addonName, addonTable = ...
 
--- Import: Engine, Locales, PrivateDB, ProfileDB, GlobalDB
+-- Create references to ElvUI internals
 local E, L, V, P, G = unpack(ElvUI)
 
 -- Create a plugin within ElvUI and adopt AceHook-3.0, AceEvent-3.0 and AceTimer-3.0. We can make use of these later.
@@ -43,9 +40,6 @@ local MyPlugin = E:NewModule('MyPluginName', 'AceHook-3.0', 'AceEvent-3.0', 'Ace
 -- We can use this to automatically insert our GUI tables when ElvUI_Options is loaded.
 local EP = LibStub("LibElvUIPlugin-1.0")
 
--- Don't worry about this
-local addonName, addonTable = ...
-
 -- Default options
 P["MyPlugin"] = {
 	["SomeToggleOption"] = true,
@@ -53,7 +47,8 @@ P["MyPlugin"] = {
 }
 
 -- Function we can call when a setting changes.
--- In this case it just checks if "SomeToggleOption" is enabled. If it is it prints the value of "SomeRangeOption", otherwise it tells you that "SomeToggleOption" is disabled.
+-- In this case it just checks if "SomeToggleOption" is enabled. If it is it prints the value of "SomeRangeOption"
+-- otherwise it tells you that "SomeToggleOption" is disabled.
 function MyPlugin:Update()
 	local enabled = E.db.MyPlugin.SomeToggleOption
 	local range = E.db.MyPlugin.SomeRangeOption
@@ -65,7 +60,8 @@ function MyPlugin:Update()
 	end
 end
 
--- This function inserts our GUI table into the ElvUI Config. You can read about AceConfig here: http://www.wowace.com/addons/ace3/pages/ace-config-3-0-options-tables/
+-- This function inserts our GUI table into the ElvUI Options.
+-- You can read about AceConfig here: http://www.wowace.com/addons/ace3/pages/ace-config-3-0-options-tables/
 function MyPlugin:InsertOptions()
 	E.Options.args.MyPlugin = {
 		order = 100,
@@ -81,7 +77,7 @@ function MyPlugin:InsertOptions()
 				end,
 				set = function(info, value)
 					E.db.MyPlugin.SomeToggleOption = value
-					MyPlugin:Update() --We changed a setting, call our Update function
+					MyPlugin:Update() -- We changed a setting, call our Update function
 				end,
 			},
 			SomeRangeOption = {
@@ -96,7 +92,7 @@ function MyPlugin:InsertOptions()
 				end,
 				set = function(info, value)
 					E.db.MyPlugin.SomeRangeOption = value
-					MyPlugin:Update() --We changed a setting, call our Update function
+					MyPlugin:Update() -- We changed a setting, call our Update function
 				end,
 			},
 		},
@@ -142,5 +138,5 @@ E.db.BlazePlugin
 In the "MyPlugin:InsertOptions()" function, you should change the table structure so that your GUI table uses a unique table key. Example:  
 
 ```Lua
-E.Options.args.BlazePlugin = {
+E.Options.args.BlazePlugin = {}
 ```
