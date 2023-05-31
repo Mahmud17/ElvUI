@@ -38,5 +38,5 @@
 
 * [Changelogs](https://github.com/tukui-org/ElvUI/wiki/changelogs)
 * [Discord](https://discord.gg/xFWcfgE)
-* [Donate](https://tukui.org/support.php)
-* [Website](https://www.tukui.org/welcome.php)
+* [Donate](https://tukui.org/support)
+* [Website](https://www.tukui.org/)
