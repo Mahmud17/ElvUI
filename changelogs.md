@@ -1,3 +1,3 @@
 **Changelog documentation for all ElvUI versions:**  
 
-[https://www.tukui.org/download.php?ui=elvui&changelog](https://www.tukui.org/download.php?ui=elvui&changelog)
+[https://github.com/tukui-org/ElvUI/blob/development/CHANGELOG.md](https://github.com/tukui-org/ElvUI/blob/development/CHANGELOG.md)
