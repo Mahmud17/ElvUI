@@ -10,9 +10,9 @@ and interfaces for World of Warcraft including the very popular user interfaces 
 
 **Downloads:**  
 
-[ElvUI for all WoW flavors](https://www.tukui.org/)  
+[ElvUI for all WoW flavors](https://tukui.org/elvui)  
 
-*Note: We only support official Blizzard servers. No private servers.  
+*Note: We only support official Blizzard servers. No private servers.*  
 
 **Wiki and Guides:**
 
