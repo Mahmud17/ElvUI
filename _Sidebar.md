@@ -1,6 +1,7 @@
 ## Home
 
 * [Home](https://github.com/tukui-org/ElvUI/wiki)
+* [Troubleshooting Steps](https://github.com/tukui-org/ElvUI/wiki/troubleshoot)
 
 ## General Guides
 
@@ -14,7 +15,7 @@
 * [Performance Optimization (Home)](https://github.com/tukui-org/ElvUI/wiki/performance-optimization)
 * [Performance Optimization (Classic)](https://github.com/tukui-org/ElvUI/wiki/performance-optimization-classic)
 * [Performance Optimization (Retail)](https://github.com/tukui-org/ElvUI/wiki/performance-optimization-retail)
-* [Troubleshooting and Testing](https://github.com/tukui-org/ElvUI/wiki/performance-troubleshooting)
+* [Performance Troubleshooting](https://github.com/tukui-org/ElvUI/wiki/performance-troubleshooting)
 
 ## Feature Guides
 
