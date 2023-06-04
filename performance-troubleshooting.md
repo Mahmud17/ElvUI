@@ -10,7 +10,7 @@
 2. Finish the boss encounter and stop the data collection by clicking on ![Stop](https://i.imgur.com/OhqonOf.png "Stop")  
 3. If you want to profile multiple encounters make sure to reset the data in between pulls using the ![Reset](https://i.imgur.com/LSiR6NP.png "Reset") button  
 > **Share results**
-1. Upload 3 screenshots of your results in our Discord channel #elvui-performance  
+1. Upload 3 screenshots of your results on our Discord  
 2. One of them sorted by `calls/sec`  
 3. The other one sorted by `time/call`  
 4. And one of the `/estatus` panel  
