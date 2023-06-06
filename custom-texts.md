@@ -21,7 +21,7 @@ All of ElvUI UnitFrames support custom tags. Here is a compiled list of the fram
 `Arena` Frames  
 `Boss` Frames  
 `Assist` Frames (**Tank** Frames)  
-`Party` Frames (**Raid**, **Raid-40**, and **Raid Pet** Frames)  
+`Party` Frames (**Raid 1**, **Raid 2**, **Raid 3**, and **Raid Pet** Frames)  
 
 ## Step 2 - Creating a New Element
 
