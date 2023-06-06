@@ -1,7 +1,7 @@
 ## What are tags?
 Sometimes you will want certain information on your UnitFrames.  
 Some people would like to see what group they are in, how much health they have left as a percent or an abbreviated value.  
-Tags will allow you to add this information and more to your UnitFrames.  
+Tags will allow you to add this information and more to your UnitFrames.  A complete list of tags can be found in-game in the ElvUI config -> Available Tags section.
 
 Elv has gone to great lengths to make sure you are covered when it comes to customizing your UnitFrames to be exactly how you want them.  
 This comes with somewhat of a price tag (pun intented). This guide provides an outline that should get you where you want to go.  
