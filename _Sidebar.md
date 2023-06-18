@@ -6,6 +6,7 @@
 ## General Guides
 
 * [Backups](https://www.wowhead.com/backing-up-important-wow-data)
+* [Chat Bubbles](https://github.com/tukui-org/ElvUI/wiki/chat-bubble-replacements)
 * [Errors](https://github.com/tukui-org/ElvUI/wiki/errors)
 * [Install](https://github.com/tukui-org/ElvUI/wiki/install)
 * [Wowhead](https://www.wowhead.com/guides/elvui-addon-setup-customization)
@@ -19,9 +20,9 @@
 
 ## Feature Guides
 
-* [Filters](https://github.com/tukui-org/ElvUI/wiki/filters)
 * [Custom Media](https://github.com/tukui-org/ElvUI/wiki/custom-media)
 * [Custom Texts](https://github.com/tukui-org/ElvUI/wiki/custom-texts)
+* [Filters](https://github.com/tukui-org/ElvUI/wiki/filters)
 * [Profile Export](https://github.com/tukui-org/ElvUI/wiki/export)
 
 ## Coding Guides
