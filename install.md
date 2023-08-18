@@ -21,7 +21,7 @@
 **Step 4)** Open the extracted folder and check the capitalization  
 **Example:** For ElvUI the following 3 folders (case matters): `ElvUI` | `ElvUI_Options` | `ElvUI_Libraries`  
 
-**Step 5)** Move them to the correct WoW folder: Either **\_retail\_** or **\_classic\_** or **\_classic_era\_** -> **Interface** -> **AddOns** 
+**Step 5)** Move them to the correct WoW folder: Either **\_retail\_** or **\_classic\_** or **\_classic_era\_** -> **Interface** -> **AddOns**  
 **Use the method shown below to find the wow location by using the Battle.net Application. If the AddOns folder is not there, go ahead and create one.**
 
 **Many people have multiple World of Warcraft folders on their system and don't know about it.**  
