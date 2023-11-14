@@ -40,6 +40,6 @@
 ## Links
 
 * [Changelogs](https://github.com/tukui-org/ElvUI/wiki/changelogs)
-* [Discord](https://discord.gg/xFWcfgE)
+* [Discord](https://discord.tukui.org)
 * [Donate](https://tukui.org/support)
 * [Website](https://www.tukui.org/)
