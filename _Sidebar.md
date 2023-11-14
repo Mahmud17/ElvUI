@@ -8,6 +8,7 @@
 * [Backups](https://www.wowhead.com/backing-up-important-wow-data)
 * [Chat Bubbles](https://github.com/tukui-org/ElvUI/wiki/chat-bubble-replacements)
 * [Errors](https://github.com/tukui-org/ElvUI/wiki/errors)
+* [Paging](https://github.com/tukui-org/ElvUI/wiki/paging)
 * [Install](https://github.com/tukui-org/ElvUI/wiki/install)
 * [Wowhead](https://www.wowhead.com/guides/elvui-addon-setup-customization)
 
