@@ -17,7 +17,6 @@
 * [Performance Optimization (Home)](https://github.com/tukui-org/ElvUI/wiki/performance-optimization)
 * [Performance Optimization (Classic)](https://github.com/tukui-org/ElvUI/wiki/performance-optimization-classic)
 * [Performance Optimization (Retail)](https://github.com/tukui-org/ElvUI/wiki/performance-optimization-retail)
-* [Performance Troubleshooting](https://github.com/tukui-org/ElvUI/wiki/performance-troubleshooting)
 
 ## Feature Guides
 
