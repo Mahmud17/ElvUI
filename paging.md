@@ -1,4 +1,4 @@
-`<x>` refers to the bar you want to get the various stance/shapeshift/form abilities from
+### `<x>` refers to the bar you want to get the various stance/shapeshift/form abilities from
 
 ## Druid
 
