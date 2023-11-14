@@ -20,5 +20,4 @@
 # Links
 
 1. [Latest ElvUI Build](https://www.tukui.org/)  
-2. [ElvUI CPU plugin](https://github.com/Resike/ElvUI_CPU/archive/refs/heads/master.zip)  
-3. [Discord invite link](https://discord.gg/xFWcfgE)
+3. [Discord](https://discord.tukui.org)
