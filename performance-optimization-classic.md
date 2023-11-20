@@ -87,7 +87,8 @@ Lua errors **will always** impact your performance. Even if you disable or hide 
 
 > ActionBars
 
-* If you have active bars which you never really interact with, disable them. You can still use the hotkeys on it.  
+* If you have active bars which you never really interact with, disable them.  
+* If you want to use hotkeys on a hidden bar, enable the bar and set visibility state to **hide**.  
 
 > Cooldown Text
 
