@@ -1,30 +1,44 @@
-### `<x>` refers to the bar you want to get the various stance/shapeshift/form abilities from
+### `x` refers to the bar you want to get the various stance/shapeshift/form abilities from
 
 ## Druid
 
-`[bonusbar:1,nostealth] <x>;` Cat Form  
-`[bonusbar:1,stealth] <x>;` Prowl Cat Form  
-`[bonusbar:2] <x>;` Tree of Life  
-`[bonusbar:3] <x>;` Bear Form  
-`[bonusbar:4] <x>;` Moonkin Form  
+* Cat Form  
+`[bonusbar:1,nostealth] x;`  
+* Prowl Cat Form  
+`[bonusbar:1,stealth] x;`  
+* Tree of Life  
+`[bonusbar:2] x;`
+* Tree of Life  
+`[bonusbar:3] x;`  
+* Moonkin Form  
+`[bonusbar:4] x;` 
 
 ## Evoker
-`[bonusbar:1] <x>;` Soar
+* Soar  
+`[bonusbar:1] x;`  
 
 ## Rogue
-`[bonusbar:1] <x>;` Stealth *(also all forms of Stealth including Vanish and Shadow Dance for Subtlety Rogues)*  
-`[bonusbar:2] <x>;` Shadow Dance and Vanish for non-Subtlety Rogues, *(will very rarely be needed)*  
+* Stealth *(also all forms of Stealth including Vanish and Shadow Dance for Subtlety Rogues)*  
+`[bonusbar:1] x;`  
+* Shadow Dance and Vanish for non-Subtlety Rogues, *(will very rarely be needed)*  
+`[bonusbar:2] x;`  
 
 ## Shadowpriest
-`[bonusbar:1] <x>;` Shadowform *(unlikely to ever be needed for a bar conditional for shadow Spec)*
+* Shadowform *(unlikely to ever be needed for a bar conditional for shadow Spec)*  
+`[bonusbar:1] x;`
 
 ## Shaman
-`[bonusbar:1] <x>;` Ghost Wolf
+* Ghost Wolf  
+`[bonusbar:1] x;`
 
 ## Warlock
-`[form:1] <x>;` Metamorphosis
+* Metamorphosis  
+`[form:1] x;`
 
 ## Warrior
-`[bonusbar:1] <x>;` Battle Stance  
-`[bonusbar:2] <x>;` Defensive Stance  
-`[bonusbar:3] <x>;` Beserker Stance  
+* Battle Stance  
+`[bonusbar:1] x;`  
+* Defensive Stance  
+`[bonusbar:2] x;`  
+* Beserker Stance  
+`[bonusbar:3] x;`
