@@ -146,4 +146,4 @@ The best time to perform a full reset is between the Pre-Expansion patch and the
 
 ## Related Links
 
-* [Troubleshooting and Testing](https://github.com/tukui-org/ElvUI/wiki/performance-troubleshooting)
+* [Troubleshooting and Testing](https://github.com/tukui-org/ElvUI/wiki/troubleshoot)
