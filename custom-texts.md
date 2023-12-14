@@ -25,7 +25,7 @@ All of ElvUI UnitFrames support custom tags. Here is a compiled list of the fram
 
 ## Step 2 - Creating a New Element
 
-![Image 1](http://i.imgur.com/6xM4wEA.png "Image 1")  
+![Image 1](https://i.imgur.com/V3yDM1M.png "Image 1")  
 
 Creating a new element with a unique and descriptive name.  
 
@@ -36,11 +36,11 @@ There is no strict limitation on how many elements each UnitFrame can have.
 
 ## Step 3 - Adding a Tag to an Element
 
-![Image 2](http://i.imgur.com/kOfyNtR.png "Image 2")  
+![Image 2](https://i.imgur.com/eJfMKBD.png "Image 2")  
 
 We can either add a tag to our new element or...  
 
-![Image 3](http://i.imgur.com/F5QtNUj.png "Image 3")  
+![Image 3](https://i.imgur.com/KMH9u29.png "Image 3")  
 
 ... we can change an element that is already in there!  
 
