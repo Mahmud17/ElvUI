@@ -6,7 +6,7 @@
 `[bonusbar:1,nostealth] x;`  
 * Prowl Cat Form  
 `[bonusbar:1,stealth] x;`  
-* Tree of Life  
+* Bear/Tree of Life  
 `[bonusbar:2] x;`
 * Tree of Life  
 `[bonusbar:3] x;`  
