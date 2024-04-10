@@ -29,7 +29,6 @@
 
 * [Layout Installer](https://github.com/tukui-org/ElvUI/wiki/layout-installer-template)
 * [Plugin Installer](https://github.com/tukui-org/ElvUI/wiki/plugin-installer-template)
-* [Symlink Tutorial](https://github.com/tukui-org/ElvUI/wiki/symlink-tutorial)
 
 ## FAQs
 
