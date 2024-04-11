@@ -6,9 +6,9 @@
 `[bonusbar:1,nostealth] x;`  
 * Prowl Cat Form  
 `[bonusbar:1,stealth] x;`  
-* Bear/Tree of Life  
-`[bonusbar:2] x;`
 * Tree of Life  
+`[bonusbar:2] x;`
+* Bear  
 `[bonusbar:3] x;`  
 * Moonkin Form  
 `[bonusbar:4] x;` 
