@@ -37,13 +37,6 @@ Following with some recommendations and explanations. They will obviously not wo
 * Turn it off for 1080p or higher. In your Graphics tab top left. (Set to "None").  
 * You will immediately see the difference if you look at player and NPC names.  
 
-> Resolution Scale (Big FPS!)
-
-* You can use a lower resolution scale and upscale it back to a crisp clean look.  
-* Start at `Resolution Scale` of 83% and adjust if needed.
-* `Resample Quality` set it to **FidelityFX Super Resolution 1.0** in the Advanced tab.  
-* `Resample Sharpness` set it to 0.00 (right side of the page) (Default is 0.2).  
-
 > Console commands for Raid effects
 
 * `/console RAIDWaterDetail 0` (Default is 0)  
