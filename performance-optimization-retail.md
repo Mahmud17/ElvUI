@@ -38,13 +38,6 @@ Following with some recommendations and explanations. They will obviously not wo
 * Alternatively you can use `Multisample Techniques` and set it to **4x** or **8x**.  
 * Enable `Multisample Alpha-Test` if you decide to use **4x** or **8x**.  
 
-> Render Scale (Big FPS!)
-
-* You can use a lower render scale and upscale it back to a crisp clean look.  
-* Start at `Render Scale` of 83% and adjust if needed.
-* Set `Resample Quality` to **FidelityFX Super Resolution 1.0** at the bottom of the Graphics tab.  
-* Set `Resample Sharpness` to **0** otherwise your screen might look blurry (Default is 0.2).  
-
 > Advanced tweaking
 
 * Disable `Ray Traced Shadows` unless you are using a 3090Ti or 4000 series.  
