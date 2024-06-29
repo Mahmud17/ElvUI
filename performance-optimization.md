@@ -1,7 +1,7 @@
 ## Guides to increase your FPS and general performance
 
-> Retail: Dragonflight  
+> Retail: Dragonflight & The War Within  
 https://github.com/tukui-org/ElvUI/wiki/performance-optimization-retail  
 
-> Classic: Wrath of the Lich King  
+> Classic: Cataclysm  
 https://github.com/tukui-org/ElvUI/wiki/performance-optimization-classic  
