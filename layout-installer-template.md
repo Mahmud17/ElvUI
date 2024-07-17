@@ -8,7 +8,7 @@ I will explain what steps you need to take, and what code you need to fill in or
 
 If you don't need help, or if you just want to get your hands on the framework to look at the code before you go any further, then you can grab the addon template here:  
 
-[MyLayoutInstallerName.zip](https://github.com/Repooc/ElvUI-Templates/releases/download/1.0/MyLayoutInstallerName.zip)  
+[MyLayoutInstallerName.zip](https://github.com/Repooc/ElvUI-Templates/releases/download/2.0/MyLayoutInstallerName.zip)  
 
 ---
 
