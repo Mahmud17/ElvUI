@@ -13,7 +13,7 @@ Following with some recommendations and explanations. They will obviously not wo
 
 * `Display Mode` should be **Fullscreen (Windowed)** which is as close to native Fullscreen as possible.  
 * `Resolution` should be your native monitor resolution. **Default** will find it for you if you click apply.  
-* `Render Scale` modifications are no longer recommended due to specific bugs resulting in lower fps than expected. Use **100%**.  
+* `Render Scale` modifications are no longer recommended due to specific bugs. Use **100%**.  
 * `UI Scale` is not used while ElvUI is enabled and should be **100** to avoid misplaced DropDowns and some other frames.  
 * `Vertical Sync` should be **Disabled** unless you encounter screen tearing.  
 * `Low Latency Mode` recommended is **NVIDIA Reflex** or **Built-in** for non GTX/RTX users.  
