@@ -148,7 +148,8 @@ Your keybinds and actionbar spell placements will not reset. They are stored on 
 
 > How to do a full reset
 
-* Uninstall WoW in your Battle.net client.  
+* Log in to the game and run `/console cvar_default` then logout and close the game.
+* Uninstall all WoW versions (Retail, Classic, Cataclysm, PTRs, Beta) in your Battle.net client.  
 * Close the Battle.net Client.  
 * Go in your drive and delete the leftover `World of Warcraft` folder.
 * Log back in to the Battle.net Client and start a fresh download.
