@@ -1,41 +1,64 @@
-## Step 1: Enable System - Graphics - Raid and Battleground
+## Step 1: Enable System - Graphics - Raid Graphics Quality
 
-First of all you have to enable the checkbox **"Enable Raid and Battleground Settings"** and then  
-switch over to the tab **"Raid and Battleground"** to setup your graphics quality in instance content.  
+First of all you have to scroll down and click on **"Raid and Battleground"** and then enable the checkbox  
+**"Raid Graphics Quality"** to setup your separate graphics settings while in instanced content.  
+
+Once this checkbox is ticked(enabled), scroll back to the very top of the page.  
+
+This guide will start at the top of the **Graphics** config and go over almost every single setting step-by-step.  
 
 Following with some recommendations and explanations. They will obviously not work for every system and setup.  
 
 > General
 
-* `Graphics Quality` can be **10**. It will automatically switch over to **Custom** in our process of tweaking.  
-* `Texture Resolution` can be **High**. Performance impact is almost non-existent and your game will look better.  
-* `Spell Density` should be **Essential**. Less effects on your screen. You will still see important effects like healing zones.  
-* `Projected Textures` has to be **Enabled**. Otherwise you will miss important void zones and die to boss mechanics.  
-
-> Environment
-
-* `View Distance` does not exist in instances. You should set it to **1**.  
-* `Environment Detail` does not exist in instances. You should set it to **1**.  
-* `Ground Clutter` does not exist in instances. You should set it to **1**.  
-
-> Effects
-
-* `Shadow Quality` can be **Low**.  
-* `Liquid Detail` can be **Low**.  
-* `Particle Density` atleast **High**. Recommended **Ultra** if your System is good.  
-* `SSAO`, `Depth Effects` and `Compute Effects` should be **Disabled**.  
-* I suggest you set `Outline Mode` to **High**.  
-
-> Example screenshot
-
-* This is the Raid and Battleground tab. Open world content is not affected by this.  
-
-![Raid and Battleground](https://i.imgur.com/jYmPVEe.png "System -> Graphics -> Raid and Battleground")
+* `Display Mode` should be **Fullscreen (Windowed)** which is as close to native Fullscreen as possible.  
+* `Resolution` should be your native monitor resolution. **Default** will find it for you if you click apply.  
+* `Render Scale` modifications are no longer recommended due to specific bugs. Use **100%**.  
+* `UI Scale` is not used while ElvUI is enabled and should be **100** to avoid misplaced DropDowns and some other frames.  
+* `Vertical Sync` should be **Disabled** unless you encounter screen tearing.  
+* `Low Latency Mode` recommended is **NVIDIA Reflex** or **Built-in** for non GTX/RTX users.  
 
 > Anti-Aliasing
 
-* Turn it off for 1080p or higher. In your Graphics tab top left. (Set to "None").  
-* You will immediately see the difference if you look at player and NPC names.  
+* Turn it off for a slight performance gain. At the top of the Graphics section (Set to **"None"**).  
+* Alternatively we recommend `Advanced` for clean edges and 3d rendered fonts. Set it to the following:  
+* `Image-Based Techniques` **CMAA** or **CMAA 2** | `Multisample Techniques` **Color 8x / Depth 8x**  
+* Enable `Multisample Alpha-Test` if you decide to use **4x** or **8x**.  
+
+> Raid and Battleground profile
+
+* `Graphics Quality` can be **10**. It will automatically switch over to **Custom** in our process of tweaking.  
+
+* `Shadow Quality` should be **Fair** or **Good**.  
+* `Liquid Detail` should be **Fair** or **Good**.  
+* `Particle Density` is recommended on **High** for clean effects (mostly stuff to dodge on the ground).  
+* `SSAO` should be **Disabled**.  
+* `Sunshafts` should be **Disabled**.  
+
+* `Texture Resolution` can be **High**. Performance impact is almost non-existent and your game will look better.  
+* `Spell Density` should be **Essential** so you see only your personal abilities and important effects like healing zones.  
+* `Projected Textures` has to be **Enabled**. Otherwise you will miss important void zones and die to boss mechanics.  
+
+* `Environment Detail` You should set it to **1**.  
+* `Ground Clutter` You should set it to **1**.  
+
+> Example screenshot
+
+* This is the Raid and Battleground section. Open world content is not affected by this.  
+
+![Raid and Battleground](https://i.imgur.com/Wd04mJM.png "Options -> Graphics -> Raid and Battleground")
+
+> Advanced section
+
+* Disable `Triple Buffering` to reduce input lag.  
+* For `Texture Filtering` the performance sweetspot is **8x** but we recommend **16x** on good hardware for clean texture sharpness.  
+* Disable `Ray Traced Shadows`.  
+* Use the `Ambient Occlusion Type` **FidelityFX CACAO** for the quality of lightning effects.  
+* The `Resample Quality` is not active on 100% Render Scale unless you used the ResampleAlwaysSharpen console command.  
+* Disable `VRS Mode`.  
+* For `Graphics API` **DirectX 12** is recommended so you can use feature flags like multi-threading and async resource creation.  
+* Disable `Target FPS` or set it to **60** on potato hardware.  
+* Avoid using the ingame FPS limiter. If you need to limit your max FPS then do it in your driver control panel.  
 
 > Console commands for Raid effects
 
@@ -74,7 +97,11 @@ Lua errors **will always** impact your performance. Even if you disable or hide 
 
 ## Step 4: Optimize your ElvUI
 
-> General - Cosmetic
+> General
+
+* Adjust **Tag Update Rate** to something around 0.25 - 0.50 for less text tag updates per second on all frames.  
+
+> Cosmetic
 
 * Using **Thin Borders**, **UnitFrame Thin Borders** and **Nameplate Thin Borders** will improve your fps slightly.  
 
@@ -86,7 +113,7 @@ Lua errors **will always** impact your performance. Even if you disable or hide 
 > Cooldown Text
 
 * We recommend to use the ElvUI Cooldown Text module instead of AddOns like OmniCC.
-* Our module is optimized for ElvUI frames.  
+* Our module is optimized for ElvUI frames and (optionally) also works for WeakAuras if needed.  
 
 > DataBars
 
