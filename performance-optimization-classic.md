@@ -1,3 +1,7 @@
+## Current state of this guide
+* Patch 1.15.7 (Classic) and Patch 4.4.2 (Cataclysm)  
+* April 13th, 2025  
+
 ## Step 1: Enable System - Graphics - Raid Graphics Quality
 
 First of all you have to scroll down and click on **"Raid and Battleground"** and then enable the checkbox  
@@ -14,16 +18,14 @@ Following with some recommendations and explanations. They will obviously not wo
 * `Display Mode` should be **Fullscreen (Windowed)** which is as close to native Fullscreen as possible.  
 * `Resolution` should be your native monitor resolution. **Default** will find it for you if you click apply.  
 * `Render Scale` modifications are no longer recommended due to specific bugs. Use **100%**.  
-* `UI Scale` is not used while ElvUI is enabled and should be **100** to avoid misplaced DropDowns and some other frames.  
 * `Vertical Sync` should be **Disabled** unless you encounter screen tearing.  
-* `Low Latency Mode` recommended is **NVIDIA Reflex** or **Built-in** for non GTX/RTX users.  
+* `Low Latency Mode` recommended is **NVIDIA Reflex** - Alternatively **Built-in** for users without a NVIDIA card.  
 
 > Anti-Aliasing
 
 * Turn it off for a slight performance gain. At the top of the Graphics section (Set to **"None"**).  
-* Alternatively we recommend `Advanced` for clean edges and 3d rendered fonts. Set it to the following:  
-* `Image-Based Techniques` **CMAA** or **CMAA 2** | `Multisample Techniques` **Color 8x / Depth 8x**  
-* Enable `Multisample Alpha-Test` if you decide to use **4x** or **8x**.  
+* Alternatively we recommend the following setup for clean edges and 3d rendered fonts:  
+* `Image-Based Techniques` **CMAA** or **CMAA 2** 
 
 > Raid and Battleground profile
 
@@ -32,11 +34,10 @@ Following with some recommendations and explanations. They will obviously not wo
 * `Shadow Quality` should be **Fair** or **Good**.  
 * `Liquid Detail` should be **Fair** or **Good**.  
 * `Particle Density` is recommended on **High** for clean effects (mostly stuff to dodge on the ground).  
-* `SSAO` should be **Disabled**.  
-* `Sunshafts` should be **Disabled**.  
+* `SSAO` and `Sunshafts` should be **Disabled**.  
 
-* `Texture Resolution` can be **High**. Performance impact is almost non-existent and your game will look better.  
-* `Spell Density` should be **Essential** so you see only your personal abilities and important effects like healing zones.  
+* `Texture Resolution` should be **High**. Performance impact is almost non-existent and your game will look better.  
+* `Spell Density` should be **Essential** so you see only your own abilities and important effects like healing zones.  
 * `Projected Textures` has to be **Enabled**. Otherwise you will miss important void zones and die to boss mechanics.  
 
 * `Environment Detail` You should set it to **1**.  
@@ -51,14 +52,19 @@ Following with some recommendations and explanations. They will obviously not wo
 > Advanced section
 
 * Disable `Triple Buffering` to reduce input lag.  
-* For `Texture Filtering` the performance sweetspot is **8x** but we recommend **16x** on good hardware for clean texture sharpness.  
+* For `Texture Filtering` the performance sweetspot is **8x** but we recommend **16x** on most hardware for clean texture sharpness.  
 * Disable `Ray Traced Shadows`.  
 * Use the `Ambient Occlusion Type` **FidelityFX CACAO** for the quality of lightning effects.  
 * The `Resample Quality` is not active on 100% Render Scale unless you used the ResampleAlwaysSharpen console command.  
 * Disable `VRS Mode`.  
 * For `Graphics API` **DirectX 12** is recommended so you can use feature flags like multi-threading and async resource creation.  
-* Disable `Target FPS` or set it to **60** on potato hardware.  
-* Avoid using the ingame FPS limiter. If you need to limit your max FPS then do it in your driver control panel.  
+* Disable `Target FPS`.  
+
+> Compatibility Settings
+
+* Do not touch any checkboxes in this section. These are DirectX 12 feature flags.  
+* All checkboxes should be filled out which means enabled.  
+* Only play around with these if you have super outdated hardware and experience frequent critical errors and game crashes.  
 
 > Console commands for Raid effects
 
@@ -93,7 +99,7 @@ Lua errors **will always** impact your performance. Even if you disable or hide 
 
 * Profiling your CPU and Memory usage is nice, but it does impact your performance.  
 * Make sure to disable it with the following chat command `/console scriptProfile 0` and then `/reload`  
-* Make sure to disable addons like **AddOn CPU Usage** if you don't need them.  
+* Make sure to uninstall profiling addons like **AddOn CPU Usage**.  
 
 ## Step 4: Optimize your ElvUI
 
@@ -109,6 +115,7 @@ Lua errors **will always** impact your performance. Even if you disable or hide 
 
 * If you have empty and unused bars which you don't use, disable them.  
 * If you want to use hotkeys on a hidden bar, enable the bar and set visibility state to **hide**.  
+* Bars with mouseover set to enabled or alpha set to 0 will still update in the background and impact performance.  
 
 > Cooldown Text
 
@@ -132,10 +139,29 @@ Lua errors **will always** impact your performance. Even if you disable or hide 
 
 > UnitFrames
 
-* Disable **Smooth Bars** in the General tab of UnitFrames.  
+* Disable **Smooth Bars** in the Health tab of each frame (Player, Target, Party, Raid, etc).  
 * The bigger your **Filter Priority** for Buffs and Debuffs, the higher the performance impact. Try to optimize them.  
 * Do not use **Portraits**.  
 * Do not use **Heal Prediction** for all frames if you are for example a DPS or Tank and don't need the information.  
+
+## Step 5: Optimize other popular AddOns
+
+> Details! Damage Meter
+
+* Set **Update Interval** to at least 0.5 in `/details options` - Display  
+* Disable **Fast Updates** in `/details options` - Bars: General  
+
+> Plater NamePlates
+
+* Set **Update Interval** to 0.5 in `/plater` - Advanced  
+
+## Step 6: Disable Blizzards AddOn profiling
+
+* Use the following chat script `/run C_CVar.RegisterCVar('addonProfilerEnabled', '1'); C_CVar.SetCVar('addonProfilerEnabled', '0')`  
+* Confirm it successfully applied with `/dump C_AddOnProfiler.IsEnabled()` which should print **false**.  
+* This process will reset after a full game restart. If you do not want to repeat this for each game session, consider the WeakAura:  
+* [Link to the WeakAura](https://wago.io/DisableCPUProfiling) - This will automate the process for you on each login.  
+* Note: This process should not be used on Public Test Realms/Clients or Beta Realms/Clients where registering CVars can crash your game.  
 
 ## Bonus
 
@@ -153,8 +179,6 @@ Your keybinds and actionbar spell placements will not reset. They are stored on 
 * Close the Battle.net Client.  
 * Go in your drive and delete the leftover `World of Warcraft` folder.
 * Log back in to the Battle.net Client and start a fresh download.
-
-The best time to perform a full reset is between the Pre-Expansion patch and the full Expansion release.  
 
 ## Related Links
 
