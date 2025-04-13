@@ -164,6 +164,7 @@ Lua errors **will always** impact your performance. Even if you disable or hide 
 * Confirm it successfully applied with `/dump C_AddOnProfiler.IsEnabled()` which should print **false**.  
 * This process will reset after a full game restart. If you do not want to repeat this for each game session, consider the WeakAura:  
 * [Link to the WeakAura](https://wago.io/DisableCPUProfiling) - This will automate the process for you on each login.  
+* Note: This process should not be used on Public Test Realms/Clients or Beta Realms/Clients where registering CVars can crash your game.  
 
 ## Bonus
 
