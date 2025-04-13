@@ -25,7 +25,7 @@ Following with some recommendations and explanations. They will obviously not wo
 
 * Turn it off for a slight performance gain. At the top of the Graphics section (Set to **"None"**).  
 * Alternatively we recommend the following setup for clean edges and 3d rendered fonts:  
-* `Image-Based Techniques` **CMAA** or **CMAA 2** 
+* `Image-Based Techniques` **CMAA**  
 
 > Raid and Battleground profile
 
