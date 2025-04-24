@@ -6,10 +6,7 @@ the right AddOn and is generally dismissive as an error.
 These are the hardest ones to diagnose because you guys have about 100 AddOns enabled  
 and then it says ElvUI is tainting it.. when in fact it could be any AddOn.  
 
-You may need to disable Taint Logging in Swatter or BugGrabber.  
-
-If the messages say **Error Loading**.. You updated while WoW was open OR It's an error on the AddOn side.  
-These never need posted. Restart WoW. If it still pops up then go post on that AddOn's page.  
+You might want to disable Taint Logging in Swatter or BugGrabber.  
 
 The remaining error is a lua error and if it doesn't say ElvUI then don't post it.  
 
