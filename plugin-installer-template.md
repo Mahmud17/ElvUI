@@ -13,7 +13,7 @@ You can see the actual code and guidelines on how to use it below.
 The .toc file tells the WoW client about your addon, and tells it which files you would like it to load.  
 
 ```Lua
-## Interface: 100007
+## Interface: 110107
 ## Author: YourNameHere
 ## Version: 1.00
 ## Title: |cff1784d1ElvUI|r |cff00b3ffMyPluginName|r
