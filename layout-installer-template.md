@@ -44,7 +44,7 @@ Make sure you include the entire error text you get (if any) and/or explain in d
 If you just want to see what the code looks like without downloading the addon itself, then you can see the contents of the included files here.  
 
 ```Lua
-## Interface: 100007
+## Interface: 110107
 ## Author: YourNameHere
 ## Version: 1.00
 ## Title: |cff1784d1ElvUI|r |cff4beb2cLayout Installer|r
