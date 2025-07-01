@@ -42,3 +42,7 @@
 `[bonusbar:2] x;`  
 * Beserker Stance  
 `[bonusbar:3] x;`
+
+## Monk (Mists of Pandaria Classic only)
+* Mistweaver Stance Swap
+`[bonusbar:1] x;`
