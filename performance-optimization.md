@@ -1,7 +1,7 @@
 ***
 ### Retail guide updated for:
 
-- The War Within (Patch: 11.1 & 11.1.5)  
+- The War Within (Patch: 11.1.7)  
 
 [Link to the retail guide](https://github.com/tukui-org/ElvUI/wiki/performance-optimization-retail)  
 
@@ -14,7 +14,7 @@
 - Season of Discovery (Patch 1.15.7)  
 - Anniversary (Patch 1.15.7)  
 - Hardcore Anniversary (Patch 1.15.7)  
-- Cataclysm (Patch 4.4.2)  
+- Mists of Pandaria Classic (Patch 5.5.0)  
 
 [Link to the classic guide](https://github.com/tukui-org/ElvUI/wiki/performance-optimization-classic)  
 ***
