@@ -30,7 +30,7 @@ Create a new text file called "SharedMedia_MyMedia.toc".
 Open the file and insert the following code:
 
 ```
-## Interface: 100000
+## Interface: 110107
 ## Title: SharedMedia_MyMedia
 ## Dependencies: SharedMedia
 
