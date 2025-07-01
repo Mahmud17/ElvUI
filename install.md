@@ -6,8 +6,9 @@
 **4)** Then move the folder(s) to:  
 • Retail: `World of Warcraft / _retail_ / Interface / AddOns`  
 • Classic: `World of Warcraft / _classic_era_ / Interface / AddOns`  
-• Cata: `World of Warcraft / _classic_ / Interface / AddOns`  
-• PTR: `World of Warcraft / _ptr_ / Interface / AddOns` 
+• Mists: `World of Warcraft / _classic_ / Interface / AddOns`  
+• PTR 1: `World of Warcraft / _ptr_ / Interface / AddOns` 
+• PTR 2: `World of Warcraft / _xptr_ / Interface / AddOns` 
 
 ## Full version
 
