@@ -5,7 +5,7 @@
 
 ## General Guides
 
-* [Backups](https://www.wowhead.com/backing-up-important-wow-data)
+* [Backups](https://github.com/tukui-org/ElvUI/wiki/backups)
 * [Chat Bubbles](https://github.com/tukui-org/ElvUI/wiki/chat-bubble-replacements)
 * [Errors](https://github.com/tukui-org/ElvUI/wiki/errors)
 * [Paging](https://github.com/tukui-org/ElvUI/wiki/paging)
