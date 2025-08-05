@@ -1,3 +1,12 @@
+## What's included in a WTF folder backup?
+
+• Most of your ingame settings such as graphics and audio  
+• Edit mode layouts (Retail only)  
+• Account-wide and character-specific macros  
+• Custom key bindings  
+• Setup of your chat windows & tabs  
+• **All AddOn settings and profiles**  
+
 ## Backup Method 1: Manually
 
 This [Wowhead guide](https://www.wowhead.com/guide/backing-up-important-wow-data-and-you-1983) covers how to manually backup your AddOn profiles and settings on Windows and Mac.
