@@ -158,14 +158,6 @@ Lua errors **will always** impact your performance. Even if you disable or hide 
 
 * Set **Update Interval** to 0.5 in `/plater` - Advanced  
 
-## Step 6: Disable Blizzards AddOn profiling
-
-* Use the following chat script `/run C_CVar.RegisterCVar('addonProfilerEnabled', '1'); C_CVar.SetCVar('addonProfilerEnabled', '0')`  
-* Confirm it successfully applied with `/dump C_AddOnProfiler.IsEnabled()` which should print **false**.  
-* This process will reset after a full game restart. If you do not want to repeat this for each game session, consider the WeakAura:  
-* [Link to the WeakAura](https://wago.io/DisableCPUProfiling) - This will automate the process for you on each login.  
-* Note: This process should not be used on Public Test Realms/Clients or Beta Realms/Clients where registering CVars can crash your game.  
-
 ## Bonus
 
 **It is highly recommended to do a full reset of your World of Warcraft installation for each expansion release.**  
