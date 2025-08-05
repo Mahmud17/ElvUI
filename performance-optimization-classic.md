@@ -1,6 +1,6 @@
 ## Current state of this guide
 * Patch 1.15.7 (Classic Era, Hardcode & Seasons) and Patch 5.5.0 (Mists of Pandaria Classic)  
-* July 1st, 2025  
+* August 5th, 2025  
 
 ## Step 1: Enable System - Graphics - Raid Graphics Quality
 
