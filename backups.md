@@ -1,0 +1,11 @@
+## Backup Method 1: Manually
+
+This [Wowhead guide](https://www.wowhead.com/guide/backing-up-important-wow-data-and-you-1983) covers how to manually backup your AddOn profiles and settings on Windows and Mac.
+
+## Backup Method 2: WowUp users
+
+The [WowUp guide](https://wowup.io/guide/my-addons/addon-settings) helps you manage backing up and restoring the current state of your AddOn profiles and settings.
+
+## Backup Method 3: Tukui Client users
+
+All [Tukui Client](https://tukui.org/client) users already enjoy automatic backups by default. To access them simply shift-click the cogwheel icon in the app. Supports Windows, Linux and Mac.
