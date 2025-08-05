@@ -1,7 +1,7 @@
 ***
 ### Retail guide updated for:
 
-- The War Within (Patch: 11.1.7)  
+- The War Within (Patch: 11.2)  
 
 [Link to the retail guide](https://github.com/tukui-org/ElvUI/wiki/performance-optimization-retail)  
 
