@@ -1,5 +1,5 @@
 ## Current state of this guide
-* Patch 11.1.7 and 11.2
+* Patch 11.2
 * August 5th, 2025
 
 ## Step 1: Enable System - Graphics - Raid Graphics Quality
@@ -32,9 +32,9 @@ Following with some recommendations and explanations. They will obviously not wo
 
 * `Graphics Quality` can be **10**. It will automatically switch over to **Custom** in our process of tweaking.  
 
-* `Shadow Quality` should be **Fair** or **Good**.  
-* `Liquid Detail` should be **Fair** or **Good**.  
-* `Particle Density` is recommended on **High** for clean effects (mostly stuff to dodge on the ground).  
+* `Shadow Quality` should be **Low** or **Fair**.  
+* `Liquid Detail` should be **Low** or **Fair**.  
+* `Particle Density` is recommended on **Good** for clean effects (mostly stuff to dodge on the ground).  
 * `SSAO`, `Depth Effects` and `Compute Effects` should be **Disabled**.  
 * `Outline Mode` should be **High**.  
 
@@ -42,7 +42,7 @@ Following with some recommendations and explanations. They will obviously not wo
 * `Spell Density` should be **Essential** so you see only your own abilities and important effects like healing zones.  
 * `Projected Textures` has to be **Enabled**. Otherwise you will miss important void zones and die to boss mechanics.  
 
-* `View Distance` You should set it to **3**.  
+* `View Distance` You should set it to **1**.  
 * `Environment Detail` You should set it to **1**.  
 * `Ground Clutter` You should set it to **1**.  
 
@@ -50,7 +50,7 @@ Following with some recommendations and explanations. They will obviously not wo
 
 * This is the Raid and Battleground section. Open world content is not affected by this.  
 
-![Raid and Battleground](https://i.imgur.com/8hGHJwe.png "Options -> Graphics -> Raid and Battleground")
+![Raid and Battleground](https://i.imgur.com/1Zw2JZT.png "Options -> Graphics -> Raid and Battleground")
 
 > Advanced section
 
