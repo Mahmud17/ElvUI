@@ -4,12 +4,12 @@
 **2)** Download the AddOn.  
 **3)** Right-click and extract it.  
 **4)** Then move the folder(s) to:  
-• `World of Warcraft / _retail_ / Interface / AddOns` -> Retail  
-• `World of Warcraft / _classic_ / Interface / AddOns` -> Mists of Pandaria  
-• `World of Warcraft / _anniversary_ / Interface / AddOns` -> The Burning Crusade  
-• `World of Warcraft / _classic_era_ / Interface / AddOns` -> Classic Era, Hardcore, and Season of Discovery  
-• `World of Warcraft / _ptr_ / Interface / AddOns` -> PTR 1  
-• `World of Warcraft / _xptr_ / Interface / AddOns` -> PTR 2  
+• `_retail_ / Interface / AddOns` -> Retail  
+• `_classic_ / Interface / AddOns` -> Mists of Pandaria  
+• `_anniversary_ / Interface / AddOns` -> The Burning Crusade  
+• `_classic_era_ / Interface / AddOns` -> Classic Era, Hardcore, and Season of Discovery  
+• `_ptr_ / Interface / AddOns` -> PTR 1  
+• `_xptr_ / Interface / AddOns` -> PTR 2  
 
 ## Full version
 
