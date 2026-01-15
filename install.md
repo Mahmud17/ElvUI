@@ -4,11 +4,12 @@
 **2)** Download the AddOn.  
 **3)** Right-click and extract it.  
 **4)** Then move the folder(s) to:  
-• Retail: `World of Warcraft / _retail_ / Interface / AddOns`  
-• Classic: `World of Warcraft / _classic_era_ / Interface / AddOns`  
-• Mists: `World of Warcraft / _classic_ / Interface / AddOns`  
-• PTR 1: `World of Warcraft / _ptr_ / Interface / AddOns`  
-• PTR 2: `World of Warcraft / _xptr_ / Interface / AddOns` 
+• `World of Warcraft / _retail_ / Interface / AddOns` -> Retail  
+• `World of Warcraft / _classic_ / Interface / AddOns` -> Mists of Pandaria  
+• `World of Warcraft / _anniversary_ / Interface / AddOns` -> The Burning Crusade  
+• `World of Warcraft / _classic_era_ / Interface / AddOns` -> Classic Era, Hardcore, and Season of Discovery  
+• `World of Warcraft / _ptr_ / Interface / AddOns` -> PTR 1  
+• `World of Warcraft / _xptr_ / Interface / AddOns` -> PTR 2  
 
 ## Full version
 
@@ -22,7 +23,7 @@
 **Step 4)** Open the extracted folder and check the capitalization  
 **Example:** For ElvUI the following 3 folders (case matters): `ElvUI` | `ElvUI_Options` | `ElvUI_Libraries`  
 
-**Step 5)** Move them to the correct WoW folder: Either **\_retail\_** or **\_classic\_** or **\_classic_era\_** -> **Interface** -> **AddOns**  
+**Step 5)** Move them to the correct WoW folder: Either **\_retail\_**, or **\_classic\_**, (see above for more) -> **Interface** -> **AddOns**  
 Use the method shown below to find the wow location by using the Battle.net Application. **If the AddOns folder is not there, go ahead and create one.**
 
 **Many people have multiple World of Warcraft folders on their system and don't know about it.**  
