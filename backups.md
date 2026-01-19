@@ -23,7 +23,7 @@ All [Tukui Client](https://tukui.org/client) users already enjoy automatic backu
 
 If you want to create a super simple backup without having to read an entire book:  
 1) Navigate to your WoW install folder  
-2) Open up the version of WoW you want to backup (`_retail_` = TWW, `_classic_` = Mists, `_classic_era_` = Era/HC/Anniversary)  
+2) Open up the version of WoW you want to backup (`_retail_` = Midnight, `_classic_` = Mists, `_classic_era_` = Era/HC/SoD, `_anniversary_` = TBC)  
 3) Right-click `WTF` and select `Send to` then `Compressed (zipped) folder`
 4) Rename the zip to something like todays date, upload it to a cloud or store it in a different folder
 
