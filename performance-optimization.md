@@ -9,12 +9,11 @@
 
 ### Classic guide updated for:
 
-- Classic Era (Patch 1.15.7)  
-- Hardcore (Patch 1.15.7)  
-- Season of Discovery (Patch 1.15.7)  
-- Anniversary (Patch 1.15.7)  
-- Hardcore Anniversary (Patch 1.15.7)  
-- Mists of Pandaria Classic (Patch 5.5.0)  
+- Classic Era (Patch 1.15.8)  
+- Hardcore (Patch 1.15.8)  
+- Season of Discovery (Patch 1.15.8)  
+- TBC Anniversary (Patch 2.5.4)  
+- Mists of Pandaria Classic (Patch 5.5.3)  
 
 [Link to the classic guide](https://github.com/tukui-org/ElvUI/wiki/performance-optimization-classic)  
 ***
