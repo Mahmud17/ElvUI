@@ -1,6 +1,6 @@
 ## Current state of this guide
-* Patch 11.2
-* August 5th, 2025
+* Patch 12.0 + 12.0.1
+* February 3rd, 2026
 
 ## Step 1: Enable System - Graphics - Raid Graphics Quality
 
