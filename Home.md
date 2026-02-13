@@ -16,4 +16,4 @@ and interfaces for World of Warcraft including the very popular user interfaces 
 
 **Wiki and Guides:**
 
-Please check out the sections of our sidebar on the right side of this page ---------->  
+Please check out the sections of our sidebar on the right side of this page ->
