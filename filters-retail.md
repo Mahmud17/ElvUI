@@ -7,9 +7,9 @@ For the technical side of this updated aura filtering process please refer to th
 
 ## Where to add or remove filters in ElvUI
 
-Go into the options tab for whatever Unitframe or Nameplate you want to edit.
-Click on Auras and then select either Buffs or Debuffs.
-In each tab you'll find "Filters" in which you can select from the below mentioned.
+Go into the options tab for whatever Unitframe or Nameplate you want to edit.  
+Click on Auras and then select either Buffs or Debuffs.  
+In each tab you'll find "Filters" in which you can select from the below mentioned.  
 
 ## Main checkboxes
 
