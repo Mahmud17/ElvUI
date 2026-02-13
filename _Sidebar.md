@@ -41,7 +41,7 @@
 
 ## Links
 
-* [Changelogs](https://github.com/tukui-org/ElvUI/wiki/changelogs)
+* [Changelogs](https://github.com/tukui-org/ElvUI/blob/main/CHANGELOG.md)
 * [Discord](https://discord.tukui.org)
-* [Donate](https://tukui.org/support)
+* [Donate](https://patreon.com/ElvUI)
 * [Website](https://www.tukui.org/)
