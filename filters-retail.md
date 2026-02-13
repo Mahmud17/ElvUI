@@ -17,11 +17,15 @@ It is no longer possible to implement custom "Whitelists" and "Blacklists" based
 ## Player & Others Checkboxes
 
 `Important:` Displays "Important" auras. There is no documentation or info whether an aura is important or not.  
+
 `Raid:` Displays "Raid" auras. This is usually everything you apply except mounts, tabards and other permanent auras.  
 `Raid Frames:` Displays Blizzards "Hots and Shields"-Whitelist (List of spells posted below).  
+
 `Is Cancelable:` Displays buffs which you are able to cancel using right-click or /cancelaura name.  
 `Not Cancelable:` Displays buffs which you can not cancel using right-click or /cancelaura name.  
+
 `Crowd Control:` Displays "CC" debuffs. There is no documentation or info whether a debuff is considered CC or not.  
+
 `Big Defensive:` Displays "Big Defensive" buffs. There is no documentation whether a buff is considered a Big Defensive or not.  
 `External Defensive:` Displays buffs like Pain Suppression and Life Cocoon. There is no list of included auras in this filter.  
 
