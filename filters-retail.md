@@ -5,7 +5,7 @@ Filtering in retail is very basic starting in patch 12.0 and going forward.
 It is no longer possible to implement custom "Whitelists" and "Blacklists" based on names or IDs.  
 For the technical side of this updated aura filtering process please refer to the [Warcraft Wiki Page](https://warcraft.wiki.gg/wiki/API_C_TooltipInfo.GetUnitAura).
 
-## Where to add or remove filters in ElvUI
+## How to add or remove filters in ElvUI
 
 Go into the options tab for whatever Unitframe or Nameplate you want to edit.  
 Click on Auras and then select either Buffs or Debuffs.  
