@@ -4,27 +4,24 @@ All the below mentioned "filter lists" are official Blizzard APIs.
 Filtering in retail is very basic starting in patch 12.0 and going forward.  
 It is no longer possible to implement custom "Whitelists" and "Blacklists" based on names or IDs.  
 
-## Descriptions
-
-**Main checkboxes**  
+## Main checkboxes
 
 `Player:` Displays all auras cast by yourself. Checking this overrides all choices made inside the "Player" group.  
 `Player Dispellable:` Displays all auras your current specialization and talent setup can dispell. Only works if the aura is not flagged "Private".  
 
-**Player & Others Checkboxes**
+## Player & Others Checkboxes
 
-`Important:` Displays auras only if Blizzard flagged them as "Important". There is no documentation or info whether an aura is important or not.  
-`Raid:` Displays auras only if Blizzard flagged them as "Raid". This is usually everything you apply except mounts, tabards and other permanent auras.  
-`Raid Frames:` Displays only auras from Blizzards custom "Hots and Shields"-Whitelist (Full list of these spells is listed at the bottom of this page).  
+`Important:` Displays "Important" auras. There is no documentation or info whether an aura is important or not.  
+`Raid:` Displays "Raid" auras. This is usually everything you apply except mounts, tabards and other permanent auras.  
+`Raid Frames:` Displays Blizzards "Hots and Shields"-Whitelist (List of spells posted below).  
 `Is Cancelable:` Displays buffs which you are able to cancel using right-click or /cancelaura name.  
 `Not Cancelable:` Displays buffs which you can not cancel using right-click or /cancelaura name.  
-`Crowd Control:` Displays debuffs only if Blizzard flagged them as "CC". There is no documentation or info whether a debuff is considered CC or not.  
-`Big Defensive:` Displays buffs only if Blizzard flagged them as "Big Defensive". There is no documentation or info whether a buff is considered a Big Defensive or not.  
+`Crowd Control:` Displays "CC" debuffs. There is no documentation or info whether a debuff is considered CC or not.  
+`Big Defensive:` Displays "Big Defensive" buffs. There is no documentation or info whether a buff is considered a Big Defensive or not.  
 `External Defensive:` Displays buffs like Pain Suppression and Life Cocoon. There is no official list of all included auras in this filter.  
 
-## List of auras
+## Spells whitelisted in the "Raid Frames" filter
 
-**Spells whitelisted in the "Raid Frames" filter**  
 **Addons can not modify these lists - no adding or removing spells**  
 
 `Preservation Evoker:`
