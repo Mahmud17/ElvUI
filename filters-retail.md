@@ -7,7 +7,10 @@ It is no longer possible to implement custom "Whitelists" and "Blacklists" based
 ## Main checkboxes
 
 `Player:` Displays all auras cast by yourself. Checking this overrides all choices made inside the "Player" group.  
-`Player Dispellable:` Displays all auras your current specialization and talent setup can dispell. Only works if the aura is not flagged "Private".  
+
+`Player Dispellable:`
+- Displays all auras your current specialization and talent setup can dispell.
+- Only works for highlighting/glow and only shows icons if the aura is not flagged "Private".  
 
 ## Player & Others Checkboxes
 
@@ -17,8 +20,8 @@ It is no longer possible to implement custom "Whitelists" and "Blacklists" based
 `Is Cancelable:` Displays buffs which you are able to cancel using right-click or /cancelaura name.  
 `Not Cancelable:` Displays buffs which you can not cancel using right-click or /cancelaura name.  
 `Crowd Control:` Displays "CC" debuffs. There is no documentation or info whether a debuff is considered CC or not.  
-`Big Defensive:` Displays "Big Defensive" buffs. There is no documentation or info whether a buff is considered a Big Defensive or not.  
-`External Defensive:` Displays buffs like Pain Suppression and Life Cocoon. There is no official list of all included auras in this filter.  
+`Big Defensive:` Displays "Big Defensive" buffs. There is no documentation whether a buff is considered a Big Defensive or not.  
+`External Defensive:` Displays buffs like Pain Suppression and Life Cocoon. There is no list of included auras in this filter.  
 
 ## Spells whitelisted in the "Raid Frames" filter
 
