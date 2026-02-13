@@ -6,7 +6,9 @@ It is no longer possible to implement custom "Whitelists" and "Blacklists" based
 
 ## Main checkboxes
 
-`Player:` Displays all auras cast by yourself. Checking this overrides all choices made inside the "Player" group.  
+`Player:`
+- Displays all auras cast by yourself.
+- Checking this overrides all choices made inside the "Player" group.  
 
 `Player Dispellable:`
 - Displays all auras your current specialization and talent setup can dispell.
