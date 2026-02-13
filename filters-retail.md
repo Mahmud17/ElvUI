@@ -3,6 +3,7 @@
 All the below mentioned "filter lists" are official Blizzard APIs.  
 Filtering in retail is very basic starting in patch 12.0 and going forward.  
 It is no longer possible to implement custom "Whitelists" and "Blacklists" based on names or IDs.  
+For the technical side of this updated aura filtering process please refer to the [Warcraft Wiki Page](https://warcraft.wiki.gg/wiki/API_C_TooltipInfo.GetUnitAura).
 
 ## Main checkboxes
 
