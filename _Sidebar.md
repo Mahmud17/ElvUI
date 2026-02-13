@@ -18,11 +18,16 @@
 * [Performance Optimization (Classic)](https://github.com/tukui-org/ElvUI/wiki/performance-optimization-classic)
 * [Performance Optimization (Retail)](https://github.com/tukui-org/ElvUI/wiki/performance-optimization-retail)
 
+## Filter Guides
+
+* [Filters (Home)](https://github.com/tukui-org/ElvUI/wiki/filters)
+* [Filters (Classic)](https://github.com/tukui-org/ElvUI/wiki/filters-classic)
+* [Filters (Retail)](https://github.com/tukui-org/ElvUI/wiki/filters-retail)
+
 ## Feature Guides
 
 * [Custom Media](https://github.com/tukui-org/ElvUI/wiki/custom-media)
 * [Custom Texts](https://github.com/tukui-org/ElvUI/wiki/custom-texts)
-* [Filters](https://github.com/tukui-org/ElvUI/wiki/filters)
 * [Profile Export](https://github.com/tukui-org/ElvUI/wiki/export)
 
 ## Coding Guides
