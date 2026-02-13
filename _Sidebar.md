@@ -35,7 +35,7 @@
 * [Layout Installer](https://github.com/tukui-org/ElvUI/wiki/layout-installer-template)
 * [Plugin Installer](https://github.com/tukui-org/ElvUI/wiki/plugin-installer-template)
 
-## FAQs
+## Archive (Old & Outdated)
 
 * [Classic FAQ](https://github.com/tukui-org/ElvUI/wiki/classic-faq)
 
