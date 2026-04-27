@@ -8,10 +8,12 @@ For the technical side of this updated aura filtering process please refer to th
 ## TL:DR + Q&A
 
 `Can I reposition spell x or y ?`  
-`Can I blacklist spell x or y ?`  
-`Can I whitelist spell x or y ?`  
+- Only if its part of the "Aura Indicator(Class)" Dropdown in the "Filters" tab of the ElvUI options.  
+- You can not add more spells to this Blizzard pre-defined list.  
+
+`Can I blacklist/whitelist spell x or y ?`  
 - Addons don't get access to aura data such as name or ID.  
-- Everything mentioned above is impossible unless the ID is part of the list further down this page.  
+- The above is impossible unless the ID is part of the list further down this page.  
 
 `Why is there no highlight for dispellable debuff xyz ?`
 - If the usual frame coloring highlight does not work for a very specific mechanic/debuff,  
