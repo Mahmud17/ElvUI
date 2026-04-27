@@ -32,6 +32,9 @@ Go into the options tab for whatever Unitframe or Nameplate you want to edit.
 Click on Auras and then select either Buffs, Debuffs or Custom.  
 In each tab you'll find "Filters" in which you can select from the below mentioned.  
 
+To give one very basic example: If you want to work on your party frames you should go into  
+UnitFrames > Group Units > Party > Auras > Then choose Buffs or Debuffs > Then click Filters  
+
 ## Main checkboxes
 
 `Player:`
